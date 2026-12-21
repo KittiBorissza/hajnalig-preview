@@ -1,0 +1,60 @@
+name: Publish rendered preview
+on:
+  push:
+    branches: [main]
+    paths: ['hajnalig-rendered-preview.zip']
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: pages-preview
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Expand and validate generated pages
+        shell: bash
+        run: |
+          set -euo pipefail
+          if test -f hajnalig-rendered-preview.zip; then
+            python3 - <<'PY'
+          import zipfile,pathlib
+          with zipfile.ZipFile('hajnalig-rendered-preview.zip') as z:
+              for f in z.infolist():
+                  p=pathlib.PurePosixPath(f.filename)
+                  assert not p.is_absolute() and '..' not in p.parts
+                  assert p.parts[0] not in ('inputs','research','.git','.github')
+              z.extractall('.')
+          PY
+            git rm hajnalig-rendered-preview.zip
+          fi
+          python3 - <<'PY'
+          from pathlib import Path
+          pages=list(Path('.').rglob('index.html'))
+          assert len(pages)==101, len(pages)
+          for p in pages:
+              assert 'name="robots" content="noindex,nofollow,noarchive"' in p.read_text(),p
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          if ! git diff --cached --quiet; then
+            git commit -m 'Expand generated website for preview'
+            git push origin HEAD:main
+          fi
+          mkdir -p /tmp/pages-preview
+          git archive HEAD | tar -xf - -C /tmp/pages-preview
+          rm -rf /tmp/pages-preview/.github /tmp/pages-preview/README.md
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/pages-preview
+      - uses: actions/deploy-pages@v4
+        id: deployment
