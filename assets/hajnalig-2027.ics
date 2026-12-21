@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Szent Gyorgy-hegy Hajnalig//HU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:hajnalig-2027-06-05@szentgyorgyhegyhajnalig.com
+DTSTAMP:20261221T140000Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Szent György-hegy Hajnalig
+DESCRIPTION:A 2027-es Hajnalig közzétett napja. A részletes program és 
+ az időpontok később érkeznek. https://szentgyorgyhegyhajnalig.com/hajn
+ alig
+LOCATION:Szent György-hegy\, Magyarország
+URL:https://szentgyorgyhegyhajnalig.com/hajnalig
+END:VEVENT
+END:VCALENDAR
