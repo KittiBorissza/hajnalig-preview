@@ -965,3 +965,58 @@ body[data-page^="partner/"] main{touch-action:pan-y pinch-zoom}
 .venue-outlets .media-logo{width:100%;height:50px;padding:2px 6px}
 .venue-outlets .media-logo img{max-height:46px;max-width:100%;object-fit:contain}
 .venue-outlets [data-outlet="csodalatosbalaton"] img{width:100%}
+
+/* Participation timeline and owner-facing preview */
+.participation-strip{display:grid;grid-template-columns:minmax(150px,auto) 1fr;gap:clamp(18px,4vw,36px);align-items:center;margin-bottom:32px;padding:22px 0;border-bottom:1px solid var(--lavender);color:#463894}
+.participation-count{display:flex;align-items:center;gap:12px}
+.participation-count>strong{font:800 clamp(4.5rem,12vw,7.2rem)/.82 var(--head);letter-spacing:-.07em;color:#247d5f}
+.participation-count>span{font:700 clamp(1.05rem,2.4vw,1.4rem)/1.16 var(--head)}
+.participation-years{min-width:0}
+.participation-years ol{display:flex;flex-wrap:wrap;list-style:none;padding:0;gap:13px 10px;margin:0 0 10px}
+.participation-years li{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:43px;font:700 .95rem/1.2 var(--head)}
+.year-dot{width:12px;height:12px;border-radius:50%;background:#319b78;outline:1px solid #247d5f;outline-offset:3px}
+.participation-years .tiny{margin:0}
+.owner-profile-link{display:inline-flex;align-items:center;min-height:44px;font-size:.88rem;font-weight:500;color:#463894;text-decoration:underline;text-underline-offset:3px}
+.upcoming-program .owner-profile-link{margin-top:5px}
+.owner-profile-bottom{border-top:1px solid #a4b1da;padding-block:12px;text-align:right}
+.owner-hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:22px}
+.owner-hero-actions .textlink{min-height:44px;display:inline-flex;align-items:center}
+.owner-dashboard{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,5vw,55px);padding:clamp(24px,5vw,52px) 0}
+.owner-dashboard h2{color:#247d5f}
+.owner-link-meta{display:flex;gap:14px;align-items:center;margin-top:30px;color:#463894}
+.owner-link-meta strong{font:800 3.3rem/.9 var(--head)}
+.owner-link-meta span{font-weight:600;max-width:180px}
+.owner-dashboard code{overflow-wrap:anywhere}
+.sample-report{margin:0;background:#fff2eb;color:#463894;padding:clamp(18px,4vw,32px);border:1.5px solid #463894}
+.sample-label{display:inline-block;background:#463894;color:white;padding:5px 9px;font-size:.78rem;font-weight:700}
+.sample-report h3{margin:14px 0 4px;font-size:clamp(1.35rem,3vw,2rem);line-height:1.1}
+.sample-total{display:flex;align-items:end;gap:12px;margin:20px 0;font-weight:600}
+.sample-total strong{font:800 4rem/.9 var(--head);color:#247d5f}
+.sample-bars{list-style:none;padding:0;display:grid;gap:14px}
+.sample-bars li{display:grid;grid-template-columns:minmax(108px,1fr) minmax(50px,1fr) 28px;align-items:center;gap:10px;font-size:.88rem}
+.sample-track{height:12px;background:#a4b1da;overflow:hidden}
+.sample-track i{height:100%;display:block;background:#247d5f}
+.owner-program{display:grid;grid-template-columns:minmax(0,1fr) minmax(60px,140px);gap:12px;align-items:center}
+.owner-program .button{display:table;margin-top:18px}
+.owner-program-art{max-width:100%;max-height:160px;object-fit:contain;transform:rotate(12deg)}
+.owner-actions{padding:clamp(24px,5vw,45px);background:#fff2eb;margin:40px 0}
+.owner-actions h2{color:#247d5f}
+.owner-action-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.owner-action-grid article{position:relative;border:1px solid #a4b1da;background:white;padding:20px;display:flex;flex-direction:column;align-items:flex-start}
+.owner-action-grid article h3{color:#463894;font-size:1.5rem;margin-top:10px}
+.owner-action-grid article .button{margin-top:auto}
+.owner-action-art{height:64px;width:64px;object-fit:contain}
+@media(max-width:680px){.participation-strip,.owner-dashboard,.owner-action-grid{grid-template-columns:1fr}.participation-strip{gap:20px}.owner-profile-bottom{text-align:left}.owner-program{grid-template-columns:minmax(0,1fr) 65px}.owner-hero-actions{align-items:flex-start;flex-direction:column}.sample-bars li{grid-template-columns:minmax(105px,1fr) minmax(30px,1fr) 24px}.owner-actions{padding:18px}}
+/* A shared vintage label, inspired by a wine label rather than a collection of seals. */
+.participation-strip{position:relative;background:#fff2eb;border:1px solid #463894;padding:clamp(20px,4vw,36px);margin-bottom:28px;gap:clamp(18px,4vw,38px)}
+.participation-count{padding-right:clamp(12px,4vw,34px);border-right:1px solid #a4b1da}
+.participation-count>strong{font:400 clamp(4.5rem,12vw,7.2rem)/.82 Georgia,serif;letter-spacing:-.08em;color:#463894}
+.participation-count>span{font:700 clamp(1.05rem,2.4vw,1.4rem)/1.1 var(--head);white-space:nowrap;letter-spacing:.03em;text-transform:uppercase}
+.participation-count small{display:block;font:400 .82rem/1.1 var(--body);text-transform:none;white-space:normal;margin-top:5px;letter-spacing:0}
+.vintage-label{margin:0 0 7px;letter-spacing:.12em;color:#463894}
+.participation-years ol{display:flex;flex-wrap:wrap;gap:7px 0;margin:0 0 8px;padding:8px 0;border-top:1px solid #a4b1da;border-bottom:1px solid #a4b1da}
+.participation-years li{font:400 clamp(1.23rem,3vw,1.85rem)/1 Georgia,serif;min-width:0;padding:0 12px;border-right:1px solid #a4b1da}
+.participation-years li:first-child{padding-left:0}
+.participation-years li:last-child{border-right:none}
+.participation-years li strong{font-weight:400}
+@media(max-width:680px){.participation-count{border-right:0;padding-right:0}.participation-years li{padding:0 9px}.participation-strip{gap:18px}}
