@@ -1,4 +1,4 @@
-import {attachPartnerClickTracking} from './partner-click-tracking.js';
+import {attachPartnerClickTracking} from './partner-click-tracking.1c1088743d.js';
 const $=s=>document.querySelector(s);
 const menu=$('.menu');menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));$('#nav').classList.toggle('open',open)});
 const norm=s=>s.toLocaleLowerCase('hu').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
@@ -53,12 +53,12 @@ if(placeSelect){
   const frame=$('#google-map-frame');const url='https://maps.google.com/maps?'+new URLSearchParams({q:query,output:'embed'});if(frame.src!==url)frame.src=url;
  }
  function selectPlace(id,pan=true){
-  placeSelect.value=id;const item=places[id];profile.hidden=!item;external.hidden=!item;source.hidden=!item?.source;
+  placeSelect.value=id;const item=places[id];profile.hidden=!item;external.hidden=!item;source.hidden=true;
   document.querySelectorAll('.illustrated-pin').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mapId===id)));
   for(const [key,marker] of Object.entries(markers))marker.getElement()?.classList.toggle('is-selected',key===id);
-  if(!item){if(mode==='google')loadGoogle();info.textContent='Kattints egy számozott helyszínre a térképen.';return}
+  if(!item){if(mode==='google')loadGoogle();info.textContent='';return}
   profile.href='/hajnalig-preview/partner/'+encodeURIComponent(id)+'/';
-  info.textContent=item.name+' · '+(item.lat==null?'GPS még ellenőrizendő':item.status);
+  info.textContent=item.name;
   source.href=item.source||'#';
   const query=item.lat==null?item.name+' Szent György-hegy Magyarország':item.lat+','+item.lon;
   external.href='https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query});
@@ -215,3 +215,9 @@ if(profileMain){
  },{passive:false});
  window.addEventListener('pageshow',()=>{navigating=false;wheelSum=0;gesture=null});
 }
+
+const partnerSearch=document.querySelector('#partner-search');
+partnerSearch?.addEventListener('input',()=>{
+ const query=norm(partnerSearch.value.trim());
+ document.querySelectorAll('.partner-report-directory li').forEach(li=>li.hidden=!norm(li.textContent).includes(query));
+});

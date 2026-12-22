@@ -1031,3 +1031,71 @@ body[data-page^="partner/"] main{touch-action:pan-y pinch-zoom}
 .program-space .upcoming-program{border:1px solid #463894;border-top:2px dashed #c43e1a;scroll-margin-top:110px}
 .program-space .upcoming-program .meta{color:#463894;border-left:3px solid #c43e1a;padding-left:9px}
 @media(max-width:680px){.participation-years li.vintage-next{margin-left:auto}.vintage-next a{padding:3px 8px}}
+
+/* Editorial cleanup: one compact, fully linked venue tile and a quieter programme note. */
+.directory-list{padding-block:26px 48px}
+body[data-page="helyszinek"] .cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:26px 20px}
+body[data-page="helyszinek"] .partner-card:not([hidden]){display:block;grid-column:auto;border:0;padding:0;min-width:0}
+body[data-page="helyszinek"] .partner-card:hover{text-decoration:none}
+body[data-page="helyszinek"] .partner-card:hover h3{text-decoration:underline}
+body[data-page="helyszinek"] .partner-card .card-image{aspect-ratio:5/3;min-height:0}
+body[data-page="helyszinek"] .partner-card .card-image :is(.partner-photo,.placeholder,.historic-art){height:100%;width:100%;min-height:0;aspect-ratio:auto}
+body[data-page="helyszinek"] .partner-card .card-content{padding:9px 0 0}
+body[data-page="helyszinek"] .card-content h3{margin:0 0 3px;font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.04}
+body[data-page="helyszinek"] .card-content .meta{font-size:.75rem;line-height:1.4;color:#463894;margin:0;text-transform:none;letter-spacing:0}
+body[data-page="helyszinek"] .historic-card .historic-art .historic-motif{height:auto;min-height:0;object-fit:contain}
+.portrait-teasers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.portrait-teasers .card-image{aspect-ratio:5/3}
+.portrait-teasers .partner-photo{width:100%;height:100%;object-fit:cover}
+.program-space .participation-strip{border-bottom:1px solid #463894}
+.program-status{margin:0;padding:16px 0;color:#463894;font-size:.95rem;scroll-margin-top:110px}
+.program-space:has(.vintage-next) .participation-strip{border-bottom:1px dashed #c43e1a}
+.venue-timeline>li{grid-template-columns:minmax(84px,100px) minmax(0,1fr)}
+.venue-timeline>li>h3{white-space:nowrap;word-break:normal;overflow-wrap:normal}
+.alltime-hero{padding:0}
+.alltime-hero-grid{padding-block:32px;gap:26px}
+.alltime-hero h1{font-size:clamp(2.6rem,6vw,4.7rem)}
+.alltime-hero-image .partner-photo{aspect-ratio:5/3}
+.alltime-stat-band{padding:0}
+.alltime-stat-band .wrap{padding-block:24px}
+.alltime-kpi strong{font-size:clamp(2.5rem,5vw,4rem)}
+.personal-report{padding-block:22px}
+.personal-report .alltime-evidence,.personal-report .owner-dashboard{padding:24px 0}
+.personal-report .owner-dashboard{display:block;border-top:1px solid #a4b1da}
+.personal-report .owner-actions{margin:20px 0;padding:20px 0;background:none;border-top:1px solid #a4b1da}
+.personal-report .owner-action-grid{display:flex;flex-wrap:wrap;gap:12px}
+.personal-report .partner-quote{margin:0 0 18px}
+.personal-report .partner-quote blockquote{font-size:clamp(1.3rem,3vw,2rem)}
+.personal-report .venue-outlets{margin:16px 0;gap:12px;display:flex;flex-wrap:wrap}
+.personal-report .venue-outlets a{width:105px;min-height:48px;display:flex;align-items:center;justify-content:center;border:0;padding:4px}
+.personal-report .venue-outlets .media-logo{height:42px}
+.partner-source-years{list-style:none;padding-left:0}
+.partner-source-years>li>strong{white-space:nowrap;color:#463894}
+.partner-gate input{display:block;width:min(100%,520px);border:1px solid #463894;padding:12px 14px;min-height:44px;margin:6px 0 16px}
+.partner-report-directory li[hidden]{display:none}
+.matine-archive{border-top:1px solid #a4b1da;border-bottom:1px solid #a4b1da;margin:20px 0;padding:8px 0}
+@media(max-width:750px){
+ body[data-page="helyszinek"] .cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+ body[data-page="helyszinek"] .partner-card .card-image{min-height:0}
+ body[data-page="helyszinek"] .partner-card .card-image :is(img,.placeholder){min-height:0}
+ body[data-page="helyszinek"] .card-content h3{font-size:1.43rem}
+ .portrait-teasers{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+ .portrait-teasers h3{font-size:1.1rem;overflow-wrap:anywhere}
+ .portrait-teasers .spotlight-label{padding:7px 0}
+ .alltime-hero-grid{grid-template-columns:1fr;padding-block:20px;gap:12px}
+ .alltime-hero-image .partner-photo{aspect-ratio:2/1}
+ .alltime-kpis{gap:12px 14px}
+ .alltime-kpi small{font-size:.72rem;line-height:1.25}
+ .alltime-kpi span{font-size:.88rem}
+ .alltime-stat-band .tiny{font-size:.75rem;margin-top:12px}
+ .venue-timeline>li{grid-template-columns:75px minmax(0,1fr);gap:10px}
+ .venue-timeline>li>h3{font-size:1.8rem;white-space:nowrap}
+ .personal-report .owner-action-grid{flex-direction:column;align-items:stretch}
+ .personal-report .venue-outlets a{width:90px}
+}
+/* Four-digit years must fit even when the archival disclosure is expanded. */
+.venue-timeline>li{grid-template-columns:122px minmax(0,1fr);align-items:start}
+.venue-timeline>li>h3{font-size:clamp(2rem,3.8vw,3rem);white-space:nowrap;min-width:0}
+@media(max-width:750px){.venue-timeline>li{grid-template-columns:82px minmax(0,1fr)}.venue-timeline>li>h3{font-size:1.8rem}}
+.portrait-teaser p{font-size:.92rem;line-height:1.55;color:#463894;margin:4px 0 0}
+@media(max-width:750px){.portrait-teasers{grid-template-columns:1fr;gap:17px}.portrait-teaser{display:grid;grid-template-columns:40% minmax(0,1fr);align-items:center;gap:14px}.portrait-teaser .spotlight-item{min-width:0}.portrait-teaser .spotlight-label h3{font-size:1.4rem}.portrait-teaser p{font-size:.85rem}}

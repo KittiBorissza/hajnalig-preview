@@ -6,13 +6,6 @@ export function decoratePartnerLink(anchor, link, {placement='profil',campaign='
   const url = new URL(link.url);
   const external = ['https:','http:','mailto:','tel:'].includes(url.protocol);
   if (!external) throw new Error('Unsupported partner link');
-  if (['website','booking','webshop'].includes(link.type) && link.relationship==='partner' && url.protocol==='https:') {
-    for (const key of [...url.searchParams.keys()]) if (key.toLowerCase().startsWith('utm_')) url.searchParams.delete(key);
-    url.searchParams.set('utm_source','szentgyorgyhegyhajnalig.com');
-    url.searchParams.set('utm_medium','referral');
-    url.searchParams.set('utm_campaign',campaign);
-    url.searchParams.set('utm_content',link.partner_id+'_'+placement);
-  }
   anchor.href=url.href;
   Object.assign(anchor.dataset,{partnerId:link.partner_id,partnerLinkId:link.link_id,
     partnerLinkType:link.type,partnerRelationship:link.relationship,partnerPlacement:placement,partnerCampaign:campaign});
