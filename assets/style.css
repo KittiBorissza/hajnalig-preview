@@ -1020,3 +1020,14 @@ body[data-page^="partner/"] main{touch-action:pan-y pinch-zoom}
 .participation-years li:last-child{border-right:none}
 .participation-years li strong{font-weight:400}
 @media(max-width:680px){.participation-count{border-right:0;padding-right:0}.participation-years li{padding:0 9px}.participation-strip{gap:18px}}
+
+/* The next vintage is deliberately unconfirmed and continues into its program. */
+.program-space .participation-strip{margin-bottom:0;border-bottom:0}
+.program-space .participation-years ol{align-items:center}
+.participation-years li.vintage-next{margin-left:auto;padding:0;border:0}
+.vintage-next a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:4px 10px;border:1px dashed #c43e1a;color:#c43e1a;text-decoration:none;background:#fff2eb;white-space:nowrap}
+.vintage-next a:hover,.vintage-next a:focus-visible{background:#fff;color:#c43e1a;outline:2px solid #c43e1a;outline-offset:3px}
+.vintage-next a span{font-size:.75em;margin-left:.15em}
+.program-space .upcoming-program{border:1px solid #463894;border-top:2px dashed #c43e1a;scroll-margin-top:110px}
+.program-space .upcoming-program .meta{color:#463894;border-left:3px solid #c43e1a;padding-left:9px}
+@media(max-width:680px){.participation-years li.vintage-next{margin-left:auto}.vintage-next a{padding:3px 8px}}
