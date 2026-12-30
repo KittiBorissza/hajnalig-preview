@@ -1,0 +1,19 @@
+# Szent György-hegy Hajnalig
+
+> A Szent György-hegy közössége és rendezvényei. A 2027-es Hajnalig közzétett napja 2027. június 5.; program és jegyek még nem ismertek. A Matiné 2027 időpontja nem ismert.
+
+## Elsődleges oldalak
+- [Hajnalig](https://szentgyorgyhegyhajnalig.com/hajnalig/)
+- [Matiné](https://szentgyorgyhegyhajnalig.com/matine/)
+- [A hegy](https://szentgyorgyhegyhajnalig.com/a-hegy/)
+- [Helyszínek](https://szentgyorgyhegyhajnalig.com/helyszinek/)
+- [Megjelenések](https://szentgyorgyhegyhajnalig.com/megjelenesek/)
+- [Archívum](https://szentgyorgyhegyhajnalig.com/archivum/)
+- [Tények és adatok](https://szentgyorgyhegyhajnalig.com/adatok.html)
+
+## Géppel olvasható fájlok
+- [esemenyek.json](https://szentgyorgyhegyhajnalig.com/adatok/esemenyek.json)
+- [helyszinek.json](https://szentgyorgyhegyhajnalig.com/adatok/helyszinek.json)
+- [archivum.json](https://szentgyorgyhegyhajnalig.com/adatok/archivum.json)
+
+A korábbi résztvevők nem automatikusan 2027-es résztvevők. Mindig az aktuális rendezvényoldal és az adott helyszín saját oldala az irányadó.

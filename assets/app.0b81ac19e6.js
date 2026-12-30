@@ -221,3 +221,4 @@ partnerSearch?.addEventListener('input',()=>{
  const query=norm(partnerSearch.value.trim());
  document.querySelectorAll('.partner-report-directory li').forEach(li=>li.hidden=!norm(li.textContent).includes(query));
 });
+

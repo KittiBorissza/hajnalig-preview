@@ -1,0 +1,7 @@
+/* Language navigation uses the existing theme tokens and tap target sizes. */
+.language-switch{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:6px 9px;border:1px solid currentColor;border-radius:30px;font:600 .85rem var(--mono);color:var(--purple);text-decoration:none;flex:none}
+.language-switch:hover,.language-switch:focus-visible{text-decoration:underline}
+html[lang=en] .hero-content h1,html[lang=en] .profile-hero h1{overflow-wrap:normal;word-break:normal}
+html[lang=en] .participation-count span{overflow-wrap:normal}
+@media(min-width:751px){header .top{gap:clamp(7px,1.3vw,20px)}header .top nav{gap:clamp(8px,1.3vw,20px)}}
+@media(max-width:750px){header .top .language-switch{order:1}header .top .theme-toggle{order:2}header .top .menu{order:3}header .top #nav{order:4}}

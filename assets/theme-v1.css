@@ -1,0 +1,48 @@
+/* Hajnalig evening palette – optional; the original light stylesheet is unchanged. */
+:root{--evening-paper:#FAF0E4;--evening-leaf:#3B412C;--evening-forest:#415733;--evening-purple:#463894;--evening-lav:#9FA7C7;--evening-ink:#212121;--evening-coral:#F36A46}
+.theme-toggle{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:44px;border:1px solid currentColor;border-radius:30px;background:transparent;color:var(--purple);font:600 .82rem var(--mono);padding:8px 12px;cursor:pointer;flex:none}
+.theme-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.theme-toggle .sun-icon{display:none}
+.theme-toggle:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(min-width:751px){header .top{gap:clamp(10px,2vw,28px)}header .top nav{gap:clamp(10px,2vw,28px)}}
+@media(max-width:750px){header .top{gap:8px;flex-wrap:wrap}header .top .logo{margin-right:auto}header .top .theme-toggle{order:1}header .top .menu{order:2}header .top #nav{order:3}header .top .theme-toggle .theme-label{display:none}}
+html[data-theme=dark]{color-scheme:dark;--bg-white:var(--evening-leaf);--bg-header:var(--evening-forest);--ink:var(--evening-paper);--purple:var(--evening-paper);--purple-aa:var(--evening-paper);--green-aa:var(--evening-paper);--orange-aa:var(--evening-paper);--paper:var(--evening-leaf);--peach:var(--evening-forest);--deep:var(--evening-paper);--lavender:var(--evening-purple);--lav:var(--evening-purple);--source-white:var(--evening-leaf);--source-paper:var(--evening-leaf);--source-ink:var(--evening-paper);--source-peach:var(--evening-forest);--source-leaf:var(--evening-paper);--source-map-pink:var(--evening-lav)}
+html[data-theme=dark] body{background:var(--evening-leaf);color:var(--evening-paper)}
+html[data-theme=dark] header,html[data-theme=dark] header.is-scrolled{background:var(--evening-leaf);border-color:var(--evening-lav);box-shadow:none}
+html[data-theme=dark] .logo img{opacity:0}
+html[data-theme=dark] .logo{background:var(--evening-paper);mask:url('./brand/szgyhh_logo-01.png') center / contain no-repeat;-webkit-mask:url('./brand/szgyhh_logo-01.png') center / contain no-repeat}
+html[data-theme=dark] .theme-toggle{color:var(--evening-paper)}
+html[data-theme=dark] .theme-toggle .moon-icon{display:none}
+html[data-theme=dark] .theme-toggle .sun-icon{display:block}
+html[data-theme=dark] :is(h1,h2,h3,.meta,.tiny,.textlink,.editorial-pull,.portrait-pull,.portrait-subheading,.editorial-lead,.editorial-paragraph,.media-copy .meta,.media-copy h3,.spotlight-label h3,.card-content .meta,.owner-profile-link,.program-status,.vintage-label,.participation-strip,.participation-count>strong,.participation-years,.alltime-source-year summary,.partner-source-years>li>strong,.press-quote blockquote,.press-quote figcaption,.press-quote figcaption a,.press-quote figcaption small,.public-press-more summary,.coverage-figure p,.coverage-figure strong,.coverage-figure>strong span,.venue-reading .venue-press-list .press-context,.venue-reading .venue-press-list .meta){color:var(--evening-paper)}
+html[data-theme=dark] :is(.mountain-story,.editorial-welcome,.spotlight,.page-intro,.partner-card,.profile-body aside,.profile-practical .channel,.contact-card,.offer-card,.report-gaps,.venue-value,.evidence-card,.venue-facts,.venue-bottom-facts .venue-facts,.press-quote,.alltime-hero,.note,.visit,.partner-tools article,.owner-action-grid article,.owner-actions,.sample-report,.participation-strip,.year-stamps li,.event-date-content,.directory-filter-band,.press-home,.calendar-options,.filters input,.filters select,textarea,form select,.map-copy select,.venue-selector select,.partner-gate input){background:var(--evening-forest);color:var(--evening-paper)}
+html[data-theme=dark] :is(.mountain-story,.editorial-welcome,.spotlight,.page-intro,.partner-card){background:var(--evening-leaf)}
+html[data-theme=dark] :is(.date-band,.festival-band,.green,.map-section,.travel-band,.lavender,.discovery-band,.archive-directory-band,.updates-callout,.profile-next,.contact-band,.event-status-band,.report-stat,.offer-card:nth-child(3n+2),.venue-selector,.alltime-stat-band,footer){background:var(--evening-purple);color:var(--evening-paper)}
+html[data-theme=dark] :is(.date-mark,.date-mark strong,.date-info h2,.date-info p,.festival-band p,.festival-band .textlink,.green p,.footer-inner h2,.footer-inner h3,footer .tiny,footer .textlink,footer .social-links a,.contact-band .social-links a,.map-section .textlink,.map-section .tiny,.travel-band a,.map-tabs button,.map-zoom){color:var(--evening-paper)}
+html[data-theme=dark] :is(.button,.calendar-choice summary,.hero .button,.button.light,.updates-callout .button,.button:hover,.hero .button:hover){background:var(--evening-paper);color:var(--evening-leaf);border-color:var(--evening-paper)}
+html[data-theme=dark] :is(.strip-button,.map-tabs button,.map-zoom,.vintage-next a){color:var(--evening-paper);border-color:var(--evening-paper);background:var(--evening-forest)}
+html[data-theme=dark] :is(.map-tabs button[aria-pressed=true],.vintage-next a:hover,.vintage-next a:focus-visible){color:var(--evening-leaf);background:var(--evening-paper)}
+html[data-theme=dark] :is(.profile-v7,.profile-v7[data-tone=green],.profile-v7[data-tone=pink],.profile-v7[data-tone=lilac],.profile-v7[data-tone=orange]){background:var(--evening-forest);color:var(--evening-paper)}
+html[data-theme=dark] .profile-v7[data-tone=lilac]{background:var(--evening-purple)}
+html[data-theme=dark] :is(.profile-v7 .profile-deck,.profile-v7 .profile-figure figcaption,.profile-page-link,.profile-index,.alltime-hero h1,.alltime-hero h2,.year-stamps strong,.sample-total strong,.owner-link-meta,.owner-actions h2,.owner-action-grid article h3,.history-year,.chart-key){color:var(--evening-paper)}
+html[data-theme=dark] .personal-report .owner-actions,html[data-theme=dark] .venue-bottom-facts .contact-card{background:transparent}
+html[data-theme=dark] :is(.media-logo-shelf>a,.media-logo,.personal-report .venue-outlets a){background:#FFFFFF;color:var(--evening-ink)}
+html[data-theme=dark] :is(.media-logo strong,.media-logo small){color:var(--evening-ink)}
+html[data-theme=dark] .social-icon{background:var(--evening-paper);color:var(--evening-purple)}
+html[data-theme=dark] :is(.leaflet-container,.leaflet-popup-content-wrapper,.leaflet-popup-tip,.leaflet-control-zoom a){color-scheme:light;color:var(--evening-ink);background:#FFFFFF}
+html[data-theme=dark] .leaflet-popup-content a{color:var(--evening-purple)}
+html[data-theme=dark] :is(input,textarea,select){color:var(--evening-paper);border-color:var(--evening-lav)}
+html[data-theme=dark] ::placeholder{color:var(--evening-paper);opacity:.85}
+html[data-theme=dark] .skip:focus{background:var(--evening-paper);color:var(--evening-ink)}
+html[data-theme=dark] :is(a,button,input,select,textarea,summary):focus-visible{outline:3px solid var(--evening-paper);outline-offset:3px}
+.data-sheet{max-width:950px;margin:auto;padding-block:48px}
+.data-sheet h1{font-size:clamp(2.7rem,6vw,5rem);text-transform:none}
+.data-sheet h2{margin-top:42px}
+.data-sheet dl{margin:28px 0}
+.data-sheet dl>div{display:grid;grid-template-columns:minmax(150px,1fr) 2fr;gap:16px;border-top:1px solid var(--source-map-pink);padding:16px 0}
+.data-sheet dt{font-weight:600}.data-sheet dd{margin:0;overflow-wrap:anywhere}
+.data-sheet .data-notice{background:var(--bg-header);padding:24px}
+.data-sheet a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.data-sheet li a{display:inline-flex;align-items:center;min-height:44px}
+.data-sheet code{font-family:var(--mono)}
+@media(max-width:650px){.data-sheet dl>div{grid-template-columns:1fr;gap:4px}.data-sheet{padding-block:30px}.data-sheet .data-notice{padding:18px}}

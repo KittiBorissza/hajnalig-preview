@@ -1,0 +1,458 @@
+{
+  "snapshot_date": "2026-12-30",
+  "scope": "A korábbi Hajnalig és Matiné anyagaiban szereplő programévek, nem teljes részvételi nyilvántartás.",
+  "archive_url": "https://szentgyorgyhegyhajnalig.com/archivum/",
+  "venues": [
+    {
+      "name": "2HA",
+      "id": "2ha",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/2ha/",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "4K Vendégház és Vinotéka",
+      "id": "korabbi-4k",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-4k/",
+      "years": [
+        2019
+      ]
+    },
+    {
+      "name": "Angyal Pince",
+      "id": "korabbi-angyal",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-angyal/",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ]
+    },
+    {
+      "name": "Bencze Birtok",
+      "id": "bencze",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/bencze/",
+      "years": [
+        2018,
+        2019,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Boksay Pince",
+      "id": "boksay",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/boksay/",
+      "years": [
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Borbolt a völgyben",
+      "id": "borbolt-a-volgyben",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/borbolt-a-volgyben/",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "El Valle Grande Ranch",
+      "id": "el-valle-grande-ranch",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/el-valle-grande-ranch/",
+      "years": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Garda Pince",
+      "id": "garda",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/garda/",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "name": "Gilvesy B-üzem",
+      "id": "gilvesy-buzem",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/gilvesy-buzem/",
+      "years": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Goldi Pince / Chill Hill",
+      "id": "korabbi-goldi-chillhill",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-goldi-chillhill/",
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    {
+      "name": "Hegymagasi Marhaságok",
+      "id": "hegymagasi-marhasagok",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/hegymagasi-marhasagok/",
+      "years": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Hoffmann Pince",
+      "id": "korabbi-hoffmann",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-hoffmann/",
+      "years": [
+        2019,
+        2021,
+        2022
+      ]
+    },
+    {
+      "name": "Horváth Pince",
+      "id": "horvath",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/horvath/",
+      "years": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Hóbor Pince",
+      "id": "hobor",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/hobor/",
+      "years": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Jakab Badacsony",
+      "id": "jakab",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/jakab/",
+      "years": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Killer Pince",
+      "id": "killer",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/killer/",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Kisapáti Udvar",
+      "id": "kisapati-udvar",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/kisapati-udvar/",
+      "years": [
+        2026
+      ]
+    },
+    {
+      "name": "Kisház a Sárkányvölgyben",
+      "id": "korabbi-kishaz",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-kishaz/",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "name": "Kiss Pince",
+      "id": "korabbi-kiss",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-kiss/",
+      "years": [
+        2020,
+        2022
+      ]
+    },
+    {
+      "name": "Kutyakaparó",
+      "id": "kutyakaparo",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/kutyakaparo/",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "La Llama Lounge",
+      "id": "la-llama-lounge",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/la-llama-lounge/",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Macskalépcsős Házikó",
+      "id": "korabbi-macskalepcsos",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-macskalepcsos/",
+      "years": [
+        2019
+      ]
+    },
+    {
+      "name": "Magashegy Pincészet",
+      "id": "korabbi-magashegy",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-magashegy/",
+      "years": [
+        2018,
+        2020,
+        2023
+      ]
+    },
+    {
+      "name": "Molnár Pince",
+      "id": "molnar",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/molnar/",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Napsárkán Pince",
+      "id": "napsarkan",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/napsarkan/",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Napvirág Pince",
+      "id": "napvirag",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/napvirag/",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Nyári Pince",
+      "id": "nyari",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/nyari/",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Palkó Zsolt",
+      "id": "palko",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/palko/",
+      "years": [
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Pap Wines",
+      "id": "pap-wines",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/pap-wines/",
+      "years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Pláne + Földi",
+      "id": "plane-foldi",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/plane-foldi/",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Pál Pince",
+      "id": "pal",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/pal/",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Szarka Gyula Pincészete",
+      "id": "korabbi-szarka",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-szarka/",
+      "years": [
+        2019
+      ]
+    },
+    {
+      "name": "Szent György Pince és Étterem",
+      "id": "korabbi-szent-gyorgy-pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-szent-gyorgy-pince/",
+      "years": [
+        2018,
+        2019,
+        2021
+      ]
+    },
+    {
+      "name": "Szászi Birtok",
+      "id": "szaszi",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/szaszi/",
+      "years": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Taberna Infinito",
+      "id": "korabbi-taberna",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-taberna/",
+      "years": [
+        2019,
+        2026
+      ]
+    },
+    {
+      "name": "Tarányi helyszín × John’s Pub",
+      "id": "taranyi-johns-pub",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/taranyi-johns-pub/",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2026
+      ]
+    },
+    {
+      "name": "Varga Pince",
+      "id": "korabbi-varga",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-varga/",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "name": "Zsili Lab",
+      "id": "zsili-lab",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/zsili-lab/",
+      "years": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "name": "Zöldülő Terasz",
+      "id": "zoldulo",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/zoldulo/",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ]
+}

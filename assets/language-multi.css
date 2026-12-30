@@ -1,0 +1,13 @@
+
+.language-picker{position:relative;flex:none;order:1;color:var(--purple)}
+.language-picker summary{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;border:1px solid currentColor;border-radius:30px;font:600 .85rem var(--mono);cursor:pointer;padding:6px 9px;list-style:none}
+.language-picker summary::-webkit-details-marker{display:none}
+.language-picker ul{position:absolute;right:0;top:100%;margin:5px 0 0;padding:5px;min-width:135px;list-style:none;background:var(--paper,#fff);border:1px solid currentColor;border-radius:12px;z-index:101}
+.language-picker a{display:flex;min-height:44px;align-items:center;padding:6px 10px;text-decoration:none}
+.language-picker a:hover,.language-picker a:focus-visible{text-decoration:underline}
+.language-picker a[aria-current]{font-weight:700}
+html[lang=de] h1,html[lang=de] h2{hyphens:auto;overflow-wrap:break-word}
+.language-picker + .theme-toggle{flex:none}
+@media(min-width:751px){header .top{gap:clamp(7px,1.3vw,20px)}header .top nav{gap:clamp(8px,1.3vw,20px)}}
+[data-theme=dark] .language-picker ul{background:var(--ink,#212121);color:var(--paper,#fff)}
+@media(max-width:750px){header .top .language-picker{order:1}header .top .theme-toggle{order:2}header .top .menu{order:3}header .top #nav{order:4}}

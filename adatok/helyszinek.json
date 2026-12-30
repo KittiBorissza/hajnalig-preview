@@ -1,0 +1,1087 @@
+{
+  "snapshot_date": "2026-12-30",
+  "scope": "Korábbi helyszínek; 2027-es részvétel nincs megerősítve. Csak a látogatói adatlapok nyilvános információi.",
+  "venues": [
+    {
+      "id": "2ha",
+      "name": "2HA",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/2ha/",
+      "description": "Kis, előzetes egyeztetéssel látogatható birtok Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Látogatás előzetes egyeztetéssel — indulás előtt érdemes ránézni a pince saját oldalára.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://www.2ha.hu/hu/main/index.html"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/pages/2HA-Sz%C5%91l%C5%91birtok-%C3%A9s-Pinc%C3%A9szet/290412374337858"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=2HA+Sz%C5%91l%C5%91birtok+Hegymagas&query_place_id=ChIJd4yYLsAGaUcRJuq7McNIgec"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.8339833,
+        "longitude": 17.4556833,
+        "source": "https://www.2ha.hu/m/hu/main/kapcsolat.html",
+        "provenance": "helyszín saját oldala",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "korabbi-4k",
+      "name": "4K Vendégház és Vinotéka",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-4k/",
+      "description": "Korábbi kisapáti vendégház és vinotéka, nagy terasszal és borospincével. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2019
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Kisapáti, 1049 hrsz. (2019-es szállásajánló)",
+      "links": []
+    },
+    {
+      "id": "korabbi-angyal",
+      "name": "Angyal Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-angyal/",
+      "description": "Hegymagasi pince, amely korábban a bor mellett a művészetnek is helyet adott. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2018,
+        2019,
+        2020,
+        2021
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Hegymagas, 887 hrsz. (turisztikai adatlap)",
+      "links": []
+    },
+    {
+      "id": "bencze",
+      "name": "Bencze Birtok",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/bencze/",
+      "description": "Időpontra foglalható kóstoló; natúr/biodinamikus borászat Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2018,
+        2019,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Látogatás előzetes egyeztetéssel — indulás előtt érdemes ránézni a pince saját oldalára.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://www.benczebirtok.hu/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/BenczePince"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/benczebirtok/"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.832321,
+        "longitude": 17.44182,
+        "source": "https://esszlessz.blog.hu/2018/05/30/szent_gyorgy-hegy_hajnalig_junius_2_itt_vannak_a_programok",
+        "provenance": "korábbi rendezvény GPS",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "boksay",
+      "name": "Boksay Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/boksay/",
+      "description": "Terasz, bor és szállás; pénteki zenei sorozat Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szezonális nyitvatartás — indulás előtt érdemes ránézni a helyszín saját oldalára.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://www.boksaypinceszet.com/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/boksaypinceszet"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Boksay+Pinc%C3%A9szet+Hegymagas&query_place_id=ChIJ678j3L8GaUcRgsbD8wwfGlY"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.834871582,
+        "longitude": 17.451165318,
+        "source": "https://www.programturizmus.hu/partner-boksay-pinceszet.html",
+        "provenance": "külső helyszínadatlap",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "borbolt-a-volgyben",
+      "name": "Borbolt a völgyben",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/borbolt-a-volgyben/",
+      "description": "Borbolt, kert, több termelő borai; nappali zene Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Rendezvényeken látogatható.",
+      "links": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/borboltavolgyben/"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/borboltavolgyben/"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Borbolt+a+v%C3%B6lgyben+Hegymagas&query_place_id=ChIJM4EaUfcHaUcR_Q-L3OyFqpU"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.83350515539631,
+        "longitude": 17.454568212918193,
+        "source": "https://www.bars10.com/HU/Hegymagas/103676008020697/Borbolt-a-v%C3%B6lgyben---Szent-Gy%C3%B6rgy-hegy",
+        "provenance": "külső helyszínadatlap",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "el-valle-grande-ranch",
+      "name": "El Valle Grande Ranch",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/el-valle-grande-ranch/",
+      "description": "Állatsimogató, szabadidős tér Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Látogatás előzetes egyeztetéssel — indulás előtt érdemes ránézni a pince saját oldalára.",
+      "links": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/103829999201284/"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.8271,
+        "longitude": 17.4583,
+        "source": "https://www.glartent.com/HU/Hegymagas/103829999201284/El-Valle-Grande-Ranch---Szent-Gy%C3%B6rgy-hegyi-%C3%81llatsimogat%C3%B3-%C3%A9s-Szabadid%C5%91s-t%C3%A9r",
+        "provenance": "külső helyszínadatlap",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "garda",
+      "name": "Garda Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/garda/",
+      "description": "Új 2026-os helyszín, kis termékválaszték, egyedi program Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Indulás előtt érdemes tájékozódni a helyszín saját oldalán.",
+      "links": [
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Garda+Pince+Hegymagas&query_place_id=ChIJ_Q1MRAAHaUcRm-0JT7FFQPY"
+        }
+      ]
+    },
+    {
+      "id": "gilvesy-buzem",
+      "name": "Gilvesy B-üzem",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/gilvesy-buzem/",
+      "description": "Borbár, borbolt, zene, vasútállomás melletti helyszín Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Indulás előtt érdemes tájékozódni a helyszín saját oldalán.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://gilvesy.hu/pages/visit-b-uzem"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/gilvesybuzem/"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/gilvesy_b_uzem/"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Gilvesy+b-%C3%BCzem+Nemesgul%C3%A1cs&query_place_id=ChIJ6WtGX9IHaUcRzErxWxqRBQA"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/gilvesy/events/"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/gilvesywinery/"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.8370299,
+        "longitude": 17.4772492,
+        "source": "https://gilvesy.hu/en/pages/b-uzem-opening-hours-location",
+        "provenance": "helyszín saját oldala",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "korabbi-goldi-chillhill",
+      "name": "Goldi Pince / Chill Hill",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-goldi-chillhill/",
+      "description": "A korai Hajnalig egyik boros, zenei és művészeti programhelyszíne. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2018,
+        2019
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szent György-hegy; 2018-as programkoordináta: 46.836010, 17.441224 (történeti adat).",
+      "links": []
+    },
+    {
+      "id": "hegymagasi-marhasagok",
+      "name": "Hegymagasi Marhaságok",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/hegymagasi-marhasagok/",
+      "description": "Piac, családi gazdaság, vendéglátás Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Látogatás előzetes egyeztetéssel — indulás előtt érdemes ránézni a pince saját oldalára.",
+      "links": [
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Hegymagasi+Marhas%C3%A1gok+Hegymagas&query_place_id=ChIJhW9i5KoAaUcRxvJknHU2sRo"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/aholszemszajnemmaradszarazon"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.83114242553711,
+        "longitude": 17.434370040893555,
+        "source": "https://www.ittjartam.hu/hegymagas/ettermek/hegymagasi-marhasagok-piacter/",
+        "provenance": "külső helyszínadatlap",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "korabbi-hoffmann",
+      "name": "Hoffmann Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-hoffmann/",
+      "description": "A Hoffmann család hegyi pincéje, borral és balatoni panorámával. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2019,
+        2021,
+        2022
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szent György-hegy – a család több telephelyének egyike.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://www.hoffmannbadacsony.hu/hu/kapcsolat"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://goo.gl/maps/3rAkyf2RMe17EguV8"
+        }
+      ]
+    },
+    {
+      "id": "horvath",
+      "name": "Horváth Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/horvath/",
+      "description": "Többgenerációs borászat, terasz, saját kóstolók Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szezonális nyitvatartás — indulás előtt érdemes ránézni a helyszín saját oldalára.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://horvathpince.hu/index.php/elerhetoseg"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/horvathpince"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Horv%C3%A1th+Pince+Hegymagas&query_place_id=ChIJWc3azOUFaUcRBWW9dPx2nWQ"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.826058,
+        "longitude": 17.449655,
+        "source": "https://esszlessz.blog.hu/2018/05/30/szent_gyorgy-hegy_hajnalig_junius_2_itt_vannak_a_programok",
+        "provenance": "korábbi rendezvény GPS",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "hobor",
+      "name": "Hóbor Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/hobor/",
+      "description": "Családi borászat, kóstoló egyeztetéssel; pohárpont Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Látogatás előzetes egyeztetéssel — indulás előtt érdemes ránézni a pince saját oldalára.",
+      "links": [
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=H%C3%B3bor+Pince+Hegymagas&query_place_id=ChIJExt5bbsGaUcRzuGf5RNt2kU"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.8308,
+        "longitude": 17.43858,
+        "source": "https://szentgyorgyhegyhajnalig.com/hobor-pince",
+        "provenance": "szervező",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "jakab",
+      "name": "Jakab Badacsony",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/jakab/",
+      "description": "Szomszéd település borászata, önálló rendezvény és szezonális terasz Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szezonális nyitvatartás — indulás előtt érdemes ránézni a helyszín saját oldalára.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://jakab-badacsony.hu/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/JakabBadacsony"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/jakab_badacsony/"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.838334,
+        "longitude": 17.477937,
+        "source": "https://jakab-badacsony.hu/contact/",
+        "provenance": "helyszín saját oldala",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "killer",
+      "name": "Killer Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/killer/",
+      "description": "Kis organikus birtok, saját programok, időszakos vendégfogadás Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szezonális nyitvatartás — indulás előtt érdemes ránézni a helyszín saját oldalára.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://killer-wines.com/kapcsolat/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/profile.php?id=100057299025871"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/killerpinceszet/"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Killer+Pinc%C3%A9szet+Kisap%C3%A1ti&query_place_id=ChIJg5rIl_EGaUcRW4eQpCfpcKI"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.83670098215703,
+        "longitude": 17.455352131528247,
+        "source": "https://killer-wines.com/kapcsolat/",
+        "provenance": "helyszín saját oldala",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "kisapati-udvar",
+      "name": "Kisapáti Udvar",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/kisapati-udvar/",
+      "description": "Új helyszín; termelői és kézműves piac helyi egyesülettel Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Rendezvényeken látogatható.",
+      "links": [
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Sarokh%C3%A1z+K%C3%A1v%C3%A9z%C3%B3+Kisap%C3%A1ti&query_place_id=ChIJZSkdysgHaUcRWPVRm-ea8xU"
+        }
+      ]
+    },
+    {
+      "id": "korabbi-kishaz",
+      "name": "Kisház a Sárkányvölgyben",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-kishaz/",
+      "description": "A Pláne Badacsony borterasz közös, Sárkányvölgybe meghirdetett korábbi programhelyszíne. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2020
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Sárkányvölgy; pontos cím nem igazolt.",
+      "links": []
+    },
+    {
+      "id": "korabbi-kiss",
+      "name": "Kiss Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-kiss/",
+      "description": "A Kiss Borpince a korábbi programokban a hegy panorámás boros helyszínei között szerepelt. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2020,
+        2022
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szent György-hegy; pontos cím nem igazolt.",
+      "links": []
+    },
+    {
+      "id": "kutyakaparo",
+      "name": "Kutyakaparó",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/kutyakaparo/",
+      "description": "Alkalmi megnyitás, vendégborászatok Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Rendezvényeken látogatható.",
+      "links": [],
+      "map_location": {
+        "latitude": 46.837894,
+        "longitude": 17.456256,
+        "source": "https://esszlessz.blog.hu/2018/05/30/szent_gyorgy-hegy_hajnalig_junius_2_itt_vannak_a_programok",
+        "provenance": "korábbi rendezvény GPS",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "la-llama-lounge",
+      "name": "La Llama Lounge",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/la-llama-lounge/",
+      "description": "Szezonális vinotéka, borbutik, kert Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szezonális nyitvatartás — indulás előtt érdemes ránézni a helyszín saját oldalára.",
+      "links": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/people/La-Llama-Lounge/100094399555540/"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/la__llama__lounge__/"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=La+Llama+Lounge+Hegymagas&query_place_id=ChIJcxpoYRYHaUcRMlfJr6L9Jt4"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.8312,
+        "longitude": 17.4449,
+        "source": "https://www.bars10.com/HU/Hegymagas/106359639196734/La-Llama-Lounge",
+        "provenance": "külső helyszínadatlap",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "korabbi-macskalepcsos",
+      "name": "Macskalépcsős Házikó",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-macskalepcsos/",
+      "description": "A Horváth Pince egykori második Hajnalig-helyszíne. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2019
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Az Oroszlános kút közelében (2019-es programleírás).",
+      "links": []
+    },
+    {
+      "id": "korabbi-magashegy",
+      "name": "Magashegy Pincészet",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-magashegy/",
+      "description": "Lázár Helén és Gémesi András kisapáti családi pincészete, természetes borokkal. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2018,
+        2020,
+        2023
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "8284 Kisapáti, Kápolna krt. 326.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://www.magashegy-pinceszet.hu/"
+        }
+      ]
+    },
+    {
+      "id": "molnar",
+      "name": "Molnár Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/molnar/",
+      "description": "Családi birtok, helyben kóstolás Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szezonális nyitvatartás — indulás előtt érdemes ránézni a helyszín saját oldalára.",
+      "links": []
+    },
+    {
+      "id": "napsarkan",
+      "name": "Napsárkán Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/napsarkan/",
+      "description": "Családi vendéglátás, előzetes foglalással Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Indulás előtt érdemes tájékozódni a helyszín saját oldalán.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://napsarkan.hu/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/szabotundenapsarkanpince"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Naps%C3%A1rk%C3%A1n+Pince+Kisap%C3%A1ti&query_place_id=ChIJyX2qarwHaUcRkYrX3VIMpT8"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.837315,
+        "longitude": 17.453694,
+        "source": "https://szentgyorgyhegyhajnalig.com/napsrkn",
+        "provenance": "szervező",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "napvirag",
+      "name": "Napvirág Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/napvirag/",
+      "description": "Foglalásos kóstoló, vendégház, 2026 visszatérő Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Látogatás előzetes egyeztetéssel — indulás előtt érdemes ránézni a pince saját oldalára.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://www.napvirag.eu/hu/"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Napvir%C3%A1g+Bor%C3%A1szat+Hegymagas&query_place_id=ChIJM5RUAo8HaUcRS5B3VnwkiOQ"
+        }
+      ]
+    },
+    {
+      "id": "nyari",
+      "name": "Nyári Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/nyari/",
+      "description": "Családi, szezonális terasz; csoportos kóstoló Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szezonális nyitvatartás — indulás előtt érdemes ránézni a helyszín saját oldalára.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://nyaripince.hu/hu/kapcsolat"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/nyaripince"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/nyaripince/"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Ny%C3%A1ri+Pince+Hegymagas&query_place_id=ChIJqceprJUGaUcRgAK2LRZaDFU"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.837684,
+        "longitude": 17.451774,
+        "source": "https://esszlessz.blog.hu/2018/05/30/szent_gyorgy-hegy_hajnalig_junius_2_itt_vannak_a_programok",
+        "provenance": "korábbi rendezvény GPS",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "palko",
+      "name": "Palkó Zsolt",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/palko/",
+      "description": "Fiatalabb helyi pince, rugalmas egyeztetéses nyitás Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Látogatás előzetes egyeztetéssel — indulás előtt érdemes ránézni a pince saját oldalára.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://www.palkozsoltpinceszete.hu/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/palkozsoltborok/"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Palk%C3%B3+Zsolt+Pinc%C3%A9szete+Kisap%C3%A1ti&query_place_id=ChIJAzdtWWUHaUcRUBDB2biy9PI"
+        }
+      ]
+    },
+    {
+      "id": "pap-wines",
+      "name": "Pap Wines",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/pap-wines/",
+      "description": "Kis családi natúrborászat; saját közvetlen kapcsolat Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Látogatás előzetes egyeztetéssel — indulás előtt érdemes ránézni a pince saját oldalára.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://papwines.com/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/PAPwines/"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/pap_winery/"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.8341666667,
+        "longitude": 17.4547222222,
+        "source": "https://szentgyorgyhegyhajnalig.com/papwines",
+        "provenance": "szervező",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "plane-foldi",
+      "name": "Pláne + Földi",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/plane-foldi/",
+      "description": "Közös borbár és előre egyeztethető présház Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Látogatás előzetes egyeztetéssel — indulás előtt érdemes ránézni a pince saját oldalára.",
+      "links": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/planebadacsony"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.836979,
+        "longitude": 17.450476,
+        "source": "https://esszlessz.blog.hu/2018/05/30/szent_gyorgy-hegy_hajnalig_junius_2_itt_vannak_a_programok",
+        "provenance": "korábbi rendezvény GPS",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "pal",
+      "name": "Pál Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/pal/",
+      "description": "Saját bor és gasztronómia; 2026 saját eseményoldalon, pohárpont Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Indulás előtt érdemes tájékozódni a helyszín saját oldalán.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://pal-wines.com/visit-us/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/wernerjozsef.pal"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/pal_wines/"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://goo.gl/maps/gBLyGwxpJmKVrZuQ7"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.8319444444,
+        "longitude": 17.4555555556,
+        "source": "https://pal-wines.com/hu/latogasson-el-hozzank/",
+        "provenance": "helyszín saját oldala",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "korabbi-szarka",
+      "name": "Szarka Gyula Pincészete",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-szarka/",
+      "description": "Szarka Gyula zenész borászként is bemutatkozott a hegyen. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2019
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Szent György-hegy; pontos cím nem igazolt.",
+      "links": []
+    },
+    {
+      "id": "korabbi-szent-gyorgy-pince",
+      "name": "Szent György Pince és Étterem",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-szent-gyorgy-pince/",
+      "description": "A korábbi Hajnalig-programokban saját borokkal és ételekkel bemutatkozó pince és étterem. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2018,
+        2019,
+        2021
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Hegymagas, Szent György-hegy 12. (korábbi adatlap)",
+      "links": []
+    },
+    {
+      "id": "szaszi",
+      "name": "Szászi Birtok",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/szaszi/",
+      "description": "Vinotéka, étterem, szállás, foglalásos kóstoló; jubileum saját oldalon Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2018,
+        2019,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Indulás előtt érdemes tájékozódni a helyszín saját oldalán.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://szaszibirtok.hu/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/szaszibirtok"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/szaszibirtok/"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Sz%C3%A1szi+Birtok+Vinot%C3%A9ka+Hegymagas&query_place_id=ChIJ_zzGDK0HaUcRbazkhBx9ae0"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.830649,
+        "longitude": 17.44649,
+        "source": "https://szaszibirtok.hu/kapcsolat",
+        "provenance": "helyszín saját oldala",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "korabbi-taberna",
+      "name": "Taberna Infinito",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-taberna/",
+      "description": "Kisapáti panorámás tapasbár és botanikus kert. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2019,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "8284 Kisapáti, Kisapáti hegy 922.",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://tabernainfinito.hu/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/tabernainfinito"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/taberna_infinito_tapasbar/"
+        }
+      ]
+    },
+    {
+      "id": "taranyi-johns-pub",
+      "name": "Tarányi helyszín × John’s Pub",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/taranyi-johns-pub/",
+      "description": "2026 ételudvar, művészet és több partner Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2020,
+        2021,
+        2022,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Rendezvényeken látogatható.",
+      "links": [
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Tar%C3%A1nyi-pr%C3%A9sh%C3%A1z+Hegymagas&query_place_id=ChIJyV0VDQAHaUcRLA8TbUvMVw0"
+        },
+        {
+          "type": "website",
+          "url": "https://taranyipince.hu/"
+        },
+        {
+          "type": "website",
+          "url": "https://www.johnspubkeszthely.hu/"
+        },
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/johnspubkeszthely"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/johnspubkeszthely/"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.835463,
+        "longitude": 17.449608,
+        "source": "https://kirandulastervezo.hu/latnivalo/hegymagas/taranyi-preshaz-1780",
+        "provenance": "külső helyszínadatlap",
+        "current_verified": false
+      }
+    },
+    {
+      "id": "korabbi-varga",
+      "name": "Varga Pince",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/korabbi-varga/",
+      "description": "Hegymagasi borospince, amely az első Hajnalig programjában is szerepelt. Korábbi Hajnalig-programok, elérhetőségek és megjelenések.",
+      "participation_years": [
+        2018
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Hegymagas, 984/2 hrsz. (külső adatlap)",
+      "links": []
+    },
+    {
+      "id": "zsili-lab",
+      "name": "Zsili Lab",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/zsili-lab/",
+      "description": "Képzőművészeti kiállítás Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Rendezvényeken látogatható.",
+      "links": []
+    },
+    {
+      "id": "zoldulo",
+      "name": "Zöldülő Terasz",
+      "profile_url": "https://szentgyorgyhegyhajnalig.com/partner/zoldulo/",
+      "description": "Családi borászat, rendezvénynapokra jelzett nyitvatartás Ismerd meg a helyszín elérhetőségeit és látogatási információit.",
+      "participation_years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "participation_2027": "not_announced",
+      "visit_information": "Rendezvényeken látogatható.",
+      "links": [
+        {
+          "type": "facebook",
+          "url": "https://www.facebook.com/zolduloterasz"
+        },
+        {
+          "type": "instagram",
+          "url": "https://www.instagram.com/zolduloterasz/"
+        },
+        {
+          "type": "google_maps",
+          "url": "https://www.google.com/maps/search/?api=1&query=Z%C3%B6ld%C3%BCl%C5%91+Terasz+Hegymagas&query_place_id=ChIJ0VYu0nsHaUcRoSRwwzpmy24"
+        }
+      ],
+      "map_location": {
+        "latitude": 46.8316521,
+        "longitude": 17.4374763,
+        "source": "https://welovebalaton.hu/hely/zoldulo-terasz",
+        "provenance": "külső helyszínadatlap",
+        "current_verified": false
+      }
+    }
+  ]
+}
