@@ -124,7 +124,7 @@ Cellars, gardens and winemakers of the hill — the people and places that have 
 
 Wander among the hill's cellars on our illustrated and interactive maps.
 
-Find your way
+Explore the map
 
 ## Events
 
@@ -136,7 +136,7 @@ Find your way
 
 The 2027 date has yet to be announced.
 
-## Faces of the hill
+## Faces from the hill
 
 All places
 
@@ -222,7 +222,7 @@ Csodálatos Magyarország · 2026
 - [Varga Pince](https://szentgyorgyhegyhajnalig.com/en/places/korabbi-varga.html)
 - [Zöldülő Terasz](https://szentgyorgyhegyhajnalig.com/en/places/zoldulo.html)
 - [Zsili Lab](https://szentgyorgyhegyhajnalig.com/en/places/zsili-lab.html)
-- [Find your way](https://szentgyorgyhegyhajnalig.com/en/hajnalig.html#terkep)
+- [Explore the map](https://szentgyorgyhegyhajnalig.com/en/hajnalig.html#terkep)
 - [Illustrated map from 2026](https://szentgyorgyhegyhajnalig.com/en/hajnalig.html#terkep)
 - [Hajnalig](https://szentgyorgyhegyhajnalig.com/en/hajnalig.html)
 - [Matiné](https://szentgyorgyhegyhajnalig.com/en/matine.html)
@@ -268,7 +268,7 @@ Photography: Orbán Péter
 
 To us, Szent György-hegy is the most remarkable of the volcanic hills that bear witness to the ancient past of the Balaton Uplands. It is just far enough from the lakeshore, from Tapolca and, for that matter, from almost everything, that only those looking for something truly out of the ordinary tend to find their way here.
 
-Every winery and winemaker on Szent György-hegy has a character of their own. Yet alongside a closeness to nature, all our wines share something of this extraordinary terroir — it lends them substance and depth.
+Every winery and winemaker on Szent György-hegy has a character of their own. Yet alongside a closeness to nature, all our wines reveal something of this extraordinary terroir, which gives them body and depth.
 
 The underlying rock comes from the sediments of the Pannonian Sea. Three to four million years ago, volcanic eruptions laid down layers of basalt and tuff above them. As the surrounding landscape eroded, the basalt-capped hill emerged, a witness to the past.
 
@@ -282,7 +282,7 @@ Perhaps it's the hill itself, perhaps its unusual atmosphere or its Mediterranea
 
 A genuinely multicultural community has taken root on the hill, where sometimes a single conversation runs in several languages at once. Love and respect for wine and the vine bind us all together, whatever our origins, age or gender.
 
-There is a DJ schooled in London-Hungarian Indian kitchens, a Latvian researcher in design theory, an architect-turned-winemaker who returned from Canada, a forester and winemaker from a German aristocratic family, an events organiser who left the Budapest advertising treadmill behind, an enthusiast who traded an IT company for natural wine, and even a nationally renowned baker who walked away from corporate life.
+There is a DJ schooled in Indian kitchens in London and Hungary, a Latvian researcher in design theory, an architect-turned-winemaker who returned from Canada, a forester and winemaker from a German aristocratic family, an events organiser who left the Budapest advertising treadmill behind, a passionate professional who traded an IT company for natural wine, and even a nationally renowned baker who walked away from corporate life.
 
 And of course, there are local people who have shaped the hill for generations, kept their ties to the vines and to nature, and helped those of us who came later find our feet.
 
@@ -296,13 +296,13 @@ You'll find red varieties on the hill too: Cabernet Sauvignon, Kékfrankos (Blau
 
 Alongside organic wines, you'll find natural wines made without added sulphur on the hill.
 
-It's worth setting out to explore our wineries: beside the familiar names, there are smaller, emerging estates making wines of real worth. Szászi Pince, Bencze Családi Birtok, Hóbor Pince, Gilvesy Pince, Pap Wines, Killer Pince, 2HA, Horváth Pince and Kiss Pince will ring a bell with many of you. You'll find wonderful wines at Angyal Pince and Magashegy Pince, and in the cellars of József Hoffmann and Bálint Földi, too.
+It's worth setting out to explore our wineries: beside the familiar names, there are smaller, up-and-coming estates producing remarkable wines. Szászi Pince, Bencze Családi Birtok, Hóbor Pince, Gilvesy Pince, Pap Wines, Killer Pince, 2HA, Horváth Pince and Kiss Pince will ring a bell with many of you. You'll find wonderful wines at Angyal Pince and Magashegy Pince, and in the cellars of József Hoffmann and Bálint Földi, too.
 
 ## Sights
 
 The hill takes its name from the chapel of Saint George that once stood at its foot. Tales of Saint George and the dragon are woven into local folklore, and one of the favourite walking destinations, a rocky fissure that stays cold summer and winter alike, is known as the dragon's hole.
 
-Walkers come here in every season. You can plan wonderful walks, from short routes to full circuits, taking in the Károly Kaán hikers' lodge, the Lion's Head Well, the Lengyel Chapel, the Tarányi Press House, the basalt columns of the Stone Gate, the Emmaus Chapel, the Chapel of the Exaltation of the Holy Cross and, of course, the wineries of the hill.
+Walkers come here in every season. You can plan wonderful walks, from short routes to full circuits, taking in the Károly Kaán mountain refuge, the Lion's Head Well, the Lengyel Chapel, the Tarányi Press House, the basalt columns of the Stone Gate, the Emmaus Chapel, the Chapel of the Exaltation of the Holy Cross and, of course, the wineries of the hill.
 
 Hungary's National Blue Trail crosses the hill too. From the panoramic lookout you can see Badacsony, Szigliget, Balatonederics, the Tapolca Basin, Csobánc, Gulács, Hegyestű and Haláp, and, on a clear day, Somló — and of course Lake Balaton itself.
 
@@ -320,7 +320,7 @@ Explore the places
 
 https://szentgyorgyhegyhajnalig.com/en/places.html
 
-Discover the places and people of previous Hajnalig gatherings: search the directory, find visiting information and explore past programmes.
+Discover the places and people of previous Hajnalig gatherings: find out where to visit and explore past programmes.
 
 # Places
 
@@ -594,17 +594,17 @@ Meet Matiné
 
 https://szentgyorgyhegyhajnalig.com/en/matine.html
 
-The daytime community gathering on Szent György-hegy. Past programmes and the latest news.
+A daytime get-together for the Szent György-hegy community, with past programmes and the latest news.
 
 # Szent György-hegy Matiné
 
-Our little autumn sibling, from midday to evening — the 2027 date will be announced soon.
+Our little autumn sibling, from midday to evening — the 2027 date is coming soon.
 
 For little ones and grown-ups, from noon to sunset — WINES • PICNICS • JUGGLERS • MUSIC • ENCOUNTERS
 
 Over the past few years, the little sibling of Szent György-hegy HAJNALIG has become a firm favourite: our early-September MATINÉ, when you can wander from noon until sunset, taste good wines and delicious bites, talk and while away the hours in the shade.
 
-Come with family, with friends, or just the two of you, and roam the hill! We have grown very fond of this daytime gathering; it has become something of a community celebration. The excitement of the grape harvest only adds to the atmosphere. The hill is a little more topsy-turvy than usual at this time of year: tractors, harvest crates, the scent of fermenting grape must in the air… and perhaps you'll even get to taste some.
+Come with family, with friends, or just the two of you, and roam the hill! We have grown very fond of this daytime gathering; it has become something of a community celebration. The excitement of the grape harvest only adds to the atmosphere. The hill is a little busier than usual at this time of year: tractors, harvest crates, the scent of fermenting grape must in the air… and perhaps you'll even get to taste some.
 
 That's Szent György-hegy MATINÉ!
 
@@ -628,7 +628,7 @@ Thanks to our sponsor Hello Parks, you'll be likely to bump into our jugglers th
 
 The organisers wholeheartedly recommend the day to anyone who simply wants to unwind and get to know the region's wines a little better.
 
-Spend the day on the hill, and of course bring family and friends. Tastings at Hóbor Pince, natural wines on Bencze Birtok's terrace, a magnificent view at Szászi Birtok, table tennis and a swing (wine in hand, naturally) at Horváth Pince, live music in the garden of Borbolt a völgyben, international wines on La Llama Lounge's terrace, views and picnics at Killer Pince, sparkling and red wines on the 2HA terrace, good food and wines at Pál Pince, good tunes and veggie bites at Pap Wines' home restaurant, a family atmosphere at Molnár Pince, a concert and tasting at the Pláne Badacsony wine terrace, an accordionist at Boksay Pince, good wines and conversations at Zsolt Palkó's, and a fire show on the hill at 8.30 pm!
+Spend the day on the hill, and of course bring family and friends. Tastings at Hóbor Pince, natural wines on Bencze Birtok's terrace, a magnificent view at Szászi Birtok, table tennis and a swing (wine in hand, naturally) at Horváth Pince, live music in the garden of Borbolt a völgyben, international wines on La Llama Lounge's terrace, views and picnics at Killer Pince, sparkling and red wines on the 2HA terrace, good food and wines at Pál Pince, good tunes and veggie bites at Pap Wines’ home restaurant, a family atmosphere at Molnár Pince, a concert and tasting at the Pláne Badacsony wine terrace, an accordionist at Boksay Pince, good wines and conversations at Zsolt Palkó's, and a fire show on the hill at 8.30 pm!
 
 There's no need to register in advance. You can get your tasting glass at any of the venues for HUF 3,000, which also helps support the event. We're preparing 1,500 glasses in all, including 500 limited-edition glasses bearing the MATINÉ logo.
 
@@ -725,7 +725,7 @@ Articles, interviews and event guides about Szent György-hegy and its venues.
 
 # In the press
 
-Articles, interviews and event guides from the hill.
+Articles, interviews and event guides about the hill.
 
 ## The hill in the press
 
@@ -955,7 +955,7 @@ The data draws on the visitor profiles. Participation in previous years does not
 
 - Previous years (JSON)
 
-- AI contents guide (Markdown)
+- AI content guide (Markdown)
 
 Data assembled: 30 December 2026. Please check the venues' own websites for current opening times and the accuracy of older map information.
 
@@ -975,7 +975,7 @@ Data assembled: 30 December 2026. Please check the venues' own websites for curr
 - [Events (JSON)](https://szentgyorgyhegyhajnalig.com/adatok/esemenyek.json)
 - [Venues (JSON)](https://szentgyorgyhegyhajnalig.com/adatok/helyszinek.json)
 - [Previous years (JSON)](https://szentgyorgyhegyhajnalig.com/adatok/archivum.json)
-- [AI contents guide (Markdown)](https://szentgyorgyhegyhajnalig.com/llms.txt)
+- [AI content guide (Markdown)](https://szentgyorgyhegyhajnalig.com/llms.txt)
 - [LLMs.txt](https://szentgyorgyhegyhajnalig.com/en/llms.txt)
 - [Full text (Markdown)](https://szentgyorgyhegyhajnalig.com/en/llms-full.txt)
 - [Machine-readable knowledge base (JSON)](https://szentgyorgyhegyhajnalig.com/en/knowledge.json)
@@ -994,7 +994,7 @@ All places
 
 8 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -1020,7 +1020,7 @@ The programme for Hajnalig 2027 (5 June) is taking shape.
 
 Excerpts translated from Hungarian. Follow the links for the original articles.
 
-> “Its body fills the mouth, its acidity is particularly lively and the tannins have a masculine character.”
+> “It has a full, mouth-filling body, its acidity is particularly lively and the tannins have a masculine character.”
 
 WineArtCulture · Wine tasting Tabunello 2018.
 
@@ -1032,11 +1032,11 @@ VisitBalaton365 · 2024 · Event review A report on Matiné 2024.
 
 2HA is a passionate one-person venture, driven by experimentation, the urge to create, and an unapologetic determination to do things its own way.
 
-The owner and winemaker believes in progress rather than convention; learning matters to him, as does a willingness to rethink things constantly. Perhaps it is no accident that Sangiovese, the grape we know from Tuscany, has found a home with him. Here on the southern slopes of Szent György-hegy, in the sunlight reflected off the lake and on volcanic soil, it feels at least as much at home as it does in Italy.
+The owner and winemaker believes in progress rather than convention; he values learning and is always ready to rethink his approach. Perhaps it is no accident that Sangiovese, the grape we know from Tuscany, has found a home with him. Here on the southern slopes of Szent György-hegy, in the sunlight reflected off the lake and on volcanic soil, it feels at least as much at home as it does in Italy.
 
 ### The beginnings
 
-Yet every article begins with the same story: all Csaba wanted was to keep horses in the Balaton Uplands. He often rode from the Káli Basin towards Szent György-hegy and knew the area well. His former neighbour, Uncle Sanyi, played no small part in what followed: in 2002, he rang Csaba to say the plot next door was for sale. Csaba said yes without so much as a proper look. But the land came with vines, and quite a few of them. Mainly Olaszrizling, with a little Kékfrankos. Horses and pastures never quite materialised; a winery did. The southern slopes, with their wonderful views — first one hectare, then two, eventually four — seemed made for vines and wine. Csaba duly bowed to their wishes. Not that it was particularly hard: he was already a lover of wine, with a particular fascination for Tuscan reds. Even now, when he can, he makes several trips there a year, sometimes just for a day to see how the vines are getting on. His consultant, Alfredo Tocchini, also visits from Tuscany twice a year, so they can taste their way through the wines together.
+Yet every article begins with the same story: all Csaba wanted was to keep horses in the Balaton Uplands. He often rode from the Káli Basin towards Szent György-hegy and knew the area well. His former neighbour, Uncle Sanyi, played no small part in what followed: in 2002, he rang Csaba to say the plot next door was for sale. Csaba said yes without so much as a proper look. But the land came with vines, and quite a few of them. Mainly Olaszrizling, with a little Kékfrankos. Horses and pastures never quite materialised; a winery did. The southern slopes, with their wonderful views — first one hectare, then two, eventually four — seemed made for vines and wine. Csaba obliged. Not that it was particularly hard: he was already a lover of wine, with a particular fascination for Tuscan reds. Even now, when he can, he makes several trips there a year, sometimes just for a day to see how the vines are getting on. His consultant, Alfredo Tocchini, also visits from Tuscany twice a year, so they can taste their way through the wines together.
 
 “I date the start of the winery to May 2003, when we planted the first vines ourselves. Originally I wanted to make one barrel of red and one of white; commercial production wasn't the aim,” he says. The first planting of his own consisted of 300 Sangiovese vines from Tuscany — just about enough for one barrel. “I loved the red wine, the flavour I'd tasted in Tuscany. It was different from the French varieties familiar to us in Hungary. I knew it would thrive here on Szent György-hegy,” he says. The rest is almost history: many thousands of vines followed those first 300. The experimental Sangiovese vineyard was born, though it took another ten years for the variety to be entered in the national register. The red made from it — an absolute must when visiting 2HA — has been sold under the name Tabunello ever since.
 
@@ -1044,7 +1044,7 @@ Yet every article begins with the same story: all Csaba wanted was to keep horse
 
 That isn't the only thing that has stayed the same. From the outset, Csaba has been consistent in his labels and his choice of varieties. In addition to Sangiovese, the estate grows Olaszrizling, Pinot Gris, Merlot, Cabernet Franc and Shiraz. “You need to have a Riesling around here, something people can compare. Then, if they taste it and notice the difference, they'll try the top reds too,” he says. They keep yields strictly in check: on average, two vines produce a single bottle of wine.
 
-The story of 2HA is one of steady, patient growth, of a great deal of experimentation and lifelong learning. All the more so as Csaba learned winemaking mainly from books, supplemented by the experience of people he knew, advisers from abroad and lots of tasting. In the first year he made fifty litres of wine, then a hundred, and so on, a little more each time. Working on a small scale gave him room to learn. Inevitably a few failed batches lie along the way, but there is no shame in that. Not long ago Csaba poured away a batch of 2018 Shiraz; as he says, you learn from that too. “My father had vines. He gave me a book, I read it and taught myself to be a small-scale grower. Then I read all the literature, came across some very practical foreign publications and, through my Italian acquaintances, kept learning. I think you can get 90 points out of 100 in winemaking by teaching yourself. I read a lot of foreign specialist literature. At least every three, four or five years there's a little revolution in technology, principles or thinking in this profession. I always keep up with them,” he says.
+The story of 2HA is one of steady, patient growth, of a great deal of experimentation and lifelong learning. All the more so as Csaba learned winemaking mainly from books, supplemented by the experience of people he knew, advisers from abroad and lots of tasting. He made fifty litres of wine in his first year, then a hundred, and a little more each year after that. Working on a small scale gave him room to learn. Inevitably a few failed batches lie along the way, but there is no shame in that. Not long ago Csaba poured away a batch of 2018 Shiraz; as he says, you learn from that too. “My father had vines. He gave me a book, I read it and taught myself to be a small-scale grower. Then I read all the literature, came across some very practical foreign publications and, through my Italian acquaintances, kept learning. I think you can get 90 points out of 100 in winemaking by teaching yourself. I read a lot of foreign specialist literature. At least every three, four or five years there's a little revolution in technology, principles or thinking in this profession. I always keep up with them,” he says.
 
 ### Beyond the vines
 
@@ -1092,7 +1092,7 @@ All places
 
 4 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -1122,7 +1122,7 @@ Typing has since given way to working with his hands, four walls to a life close
 
 ### Together, with nature
 
-István Bencze and his estate are pioneers in outlook, approach, passion and commitment to natural wines — particularly in Hungary. István is recognised in the natural wine world at home and abroad, and his wines grace the shelves of numerous wine bars and shops specialising in organic and natural wines overseas.
+István Bencze and his estate have been pioneers of natural wine, particularly in Hungary, in both their outlook and their work. István is recognised in the natural wine world at home and abroad, and his wines grace the shelves of numerous wine bars and shops specialising in organic and natural wines overseas.
 
 Today they farm eighteen hectares in some of Szent György-hegy's most prized vineyards, using only grapes they grow themselves. István has lived here since 2013; you'll often spot him in the vineyard or walking with Csete, his vizsla.
 
@@ -1134,7 +1134,7 @@ Care also means following the lunar calendar, using horsetail, nettle and camomi
 
 One of the winery's chief aims is to express its unique volcanic terroir and rediscover forgotten old Hungarian grape varieties, as well as those particularly at home in the region. István believes minimal intervention can bring out the very best in the grapes. They make unfined, unfiltered wines, now without added sulphur.
 
-A unique flavour and energy shine through in every sip of Bencze wine. Strict principles guide the work both in the vineyard and cellar. Gravity lends a hand with racking, and they take care to move the juice as little as possible on its way to becoming wine: no more than three times, bottling included. They have farmed the vineyards biodynamically since autumn 2014.
+A unique flavour and energy shine through in every sip of Bencze wine. Strict principles guide the work both in the vineyard and cellar. Gravity lends a hand with racking, and they take care to transfer the must as little as possible on its way to becoming wine: no more than three times, bottling included. They have farmed the vineyards biodynamically since autumn 2014.
 
 All their land is certified organic and biodynamic, with Demeter certification.
 
@@ -1172,7 +1172,7 @@ welovebalaton.hu bor.hu
 
 https://szentgyorgyhegyhajnalig.com/en/places/boksay.html
 
-Terrace, wine and accommodation; Friday music series. Find visiting and contact information.
+A terrace, wine and accommodation, with live music on Fridays. Find visiting and contact information.
 
 All places
 
@@ -1180,7 +1180,7 @@ All places
 
 7 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -1206,7 +1206,7 @@ The story of Boksay Pincészet reaches back to the 1980s, when Dr István Boksay
 
 They had mainly intended to use the house as a holiday home, but it turned out that this wasn't quite so simple: someone had to look after the vines that came with it. And so Boksay Pincészet was born.
 
-Today they tend five and a half hectares of vines and make wine from them. They aim for the highest quality, and it shows in what ends up in the glass. Here you can try Kéknyelű, rosé and even orange wine. Did you know there are only forty hectares of Kéknyelű vines in the entire world, and two of them belong to the Boksay family? That alone would persuade us not to miss a tasting! Don't let the name orange wine fool you: there are no oranges in it, just that distinctive colour, which makes it all the more intriguing. It's made from Pinot Gris, left on its skins for a week or two to acquire that lovely orange hue. If you're passing through, it's worth trying a glass of each. The family makes grape spirits as well!
+Today they tend five and a half hectares of vines and make wine from them. They aim for the highest quality, and it shows in what ends up in the glass. Here you can try Kéknyelű, rosé and even orange wine. Did you know there are only forty hectares of Kéknyelű vines in the entire world, and two of them belong to the Boksay family? That alone would persuade us not to miss a tasting! Don't let the name orange wine fool you: there are no oranges in it, just that distinctive colour, which makes it all the more intriguing. It's made from Pinot Gris, left on its skins for a week or two to acquire that lovely orange hue. If you're passing through, it's worth trying a glass of each. The family makes wine spirits as well!
 
 When you arrive at the Boksays', choose a good wine and settle onto their terrace, overlooking the lake, Szigliget Castle and Badacsony. The Lengyel Chapel stands just above the winery, only a couple of minutes' walk away. We aren't exaggerating when we say this is one of the loveliest views you'll find!
 
@@ -1251,7 +1251,7 @@ Photo source: Mohai Balázs / Hype&Hyper; permission required
 
 6 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2021
 
@@ -1321,7 +1321,7 @@ Photo source: VEOL – photograph at the venue; permission from the photographer
 
 3 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2024
 
@@ -1364,7 +1364,7 @@ trip.com
 
 https://szentgyorgyhegyhajnalig.com/en/places/garda.html
 
-A venue new to the 2026 festival, with a small selection and an individual programme. Find visiting and contact information.
+A venue new to the 2026 festival, with a small selection and a programme of its own. Find visiting and contact information.
 
 All places
 
@@ -1374,7 +1374,7 @@ Photo source: Garda Pince event photo; credit to be confirmed
 
 1 vintage in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2026
 
@@ -1421,7 +1421,7 @@ All places
 
 8 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -1449,7 +1449,7 @@ As owner Robert Gilvesy puts it,
 
 there's always something happening here, because there's no such thing as nothing happening!
 
-B-üzem sits opposite the Nemesgulács-Kisapáti railway station, so just hop on a train in the morning and spend the day enjoying good wines, food, company and music. In the evening, catch the last train home — no need to agonise over who's going to drive!
+B-üzem sits opposite the Nemesgulács-Kisapáti railway station, so just hop on a train in the morning and spend the day enjoying good wines, food, company and music. In the evening, catch the last train home — no need to worry about who’s driving!
 
 ### The wines
 
@@ -1500,7 +1500,7 @@ Photo source: VisitBalaton365 – Hegymagas market, an image associated with the
 
 3 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2024
 
@@ -1552,7 +1552,7 @@ All places
 
 8 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -1586,9 +1586,9 @@ Esszlessz · 2018 · Event guide
 
 You'll find Hóbor Pincészet on the south-western side of the hill, on the outskirts of Hegymagas. A true family business, they farm seven hectares of their own and lease additional vineyards.
 
-They believe good wine's fate is always decided in the vineyard, which is why they favour traditional methods of viticulture and carefully restrict yields.
+They believe the fate of a good wine is always decided in the vineyard, which is why they favour traditional methods of viticulture and carefully restrict yields.
 
-With passion and the best of their knowledge, they provide the vines with all the conditions they need, so that the fruit carries the finest flavours and aromas into the wine it becomes.
+With passion and the best of their knowledge, they provide the vines with all the conditions they need, so that the grapes pass their finest flavours and aromas on to the wine.
 
 In the cellar they favour modern reductive winemaking. Rather than using wooden barrels, they ferment and mature the wine in tanks, preserving its freshness and flavours.
 
@@ -1635,7 +1635,7 @@ All places
 
 8 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -1669,7 +1669,7 @@ HírBalaton · 2022 · Venue feature
 
 Horváth Pince is one of the longest-established cellars on the hill: Árpád Horváth and his family have grown grapes and made wine here for generations. His grandfather cared for the vines with great devotion and held the wine, the fruit of that labour, in high regard. The family winery thus builds on generations of tradition, works with local varieties and keeps up with the times in its winemaking.
 
-Modern equipment and Grandfather's barrel sit happily side by side. From the flower-filled terrace, looking out at the view, you can taste wines that embody generations of experience and all the family's hard work. Olaszrizling, Riesling, Muscat, Pinot Gris, Sauvignon Blanc, Pinot Noir and Cabernet Sauvignon are the main varieties in the cellar.
+Modern equipment sits happily alongside Grandfather’s barrel. From the flower-filled terrace, looking out at the view, you can taste wines that embody generations of experience and all the family's hard work. Olaszrizling, Riesling, Muscat, Pinot Gris, Sauvignon Blanc, Pinot Noir and Cabernet Sauvignon are the main varieties in the cellar.
 
 They were among the first in the region to plant red grapes on a significant scale, to show how the volcanic character of Szent György-hegy, better known for white wines, comes through in reds too. Their Diófás cuvée has remained one of the hill's great red wines, regularly winning awards.
 
@@ -1714,7 +1714,7 @@ All places
 
 2 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2025
 
@@ -1748,7 +1748,7 @@ Today the vines belong to Péter Jakab, the owner of Jakab Badacsony. Although t
 
 he recalls. “It was the first wine I really fell for, so much so that I could never tire of it. No other grape has quite so many faces: it can make a truly great wine of enormous substance, yet keep its energy and delicate elegance. I haven't felt that duality in any other variety. I wouldn't even really call Pinot Noir a red wine — taste it from a black glass and you might think it was white…”
 
-Jakab Badacsony's Pinot Noir vineyard covers ten hectares, leaving plenty of room to experiment too — always organically and with minimal intervention, naturally. While barrel experiments drew attention in the early years, its range now has a firm place for the light Easy, the much more assertive High, and soon the newest addition, the concentrated Experience. The whites are anchored by Kéknyelű and Vulcanus, also native to the Badacsony wine region and grown on just a few hectares. And who knows what else is hiding in the depths of their cellar…
+Jakab Badacsony's Pinot Noir vineyard covers ten hectares, leaving plenty of room to experiment too — always organically and with minimal intervention, naturally. While barrel experiments drew attention in the early years, the range now includes the light Easy, the much more assertive High, and soon the newest addition, the concentrated Experience. The whites are anchored by Kéknyelű and Vulcanus, also native to the Badacsony wine region and grown on just a few hectares. And who knows what else is hiding in the depths of their cellar…
 
 ## Visiting information
 
@@ -1788,7 +1788,7 @@ All places
 
 8 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -1879,7 +1879,7 @@ All places
 
 1 vintage in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2026
 
@@ -1926,7 +1926,7 @@ Past venue · guesthouse / wine shop
 
 1 vintage in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -1974,7 +1974,7 @@ Angyal Pince · Photo source: GoTourist
 
 4 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -2005,7 +2005,7 @@ We don't have up-to-date information on the venue's opening hours.
 
 https://szentgyorgyhegyhajnalig.com/en/places/korabbi-goldi-chillhill.html
 
-One of the early Hajnalig's venues for wine, music and art. Past programmes, contact information and coverage.
+One of the venues in the early years of Hajnalig, bringing together wine, music and art. Past programmes, contact information and coverage.
 
 All places
 
@@ -2017,7 +2017,7 @@ A detail from the illustrated Hajnalig map.
 
 2 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -2027,7 +2027,7 @@ Based on past programmes — if we've missed a year we spent together, do let us
 
 ## About the venue
 
-One of the early Hajnalig's venues for wine, music and art.
+One of the venues in the early years of Hajnalig, bringing together wine, music and art.
 
 ## Visiting information
 
@@ -2055,7 +2055,7 @@ Hoffmann Pincészet wines, not a photograph of the cellar building on the hill �
 
 3 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -2103,7 +2103,7 @@ Phone +36309361804 Email hoffmann.mostar@gmail.com Website hoffmannbadacsony.hu 
 
 https://szentgyorgyhegyhajnalig.com/en/places/korabbi-kishaz.html
 
-A former shared event venue of the Pláne Badacsony wine terrace in Sárkányvölgy. Past Hajnalig programmes, contact information and coverage.
+A former joint event venue of the Pláne Badacsony wine terrace in Sárkányvölgy. Past Hajnalig programmes, contact information and coverage.
 
 All places
 
@@ -2115,7 +2115,7 @@ A detail from the illustrated Hajnalig map.
 
 1 vintage in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2020
 
@@ -2123,7 +2123,7 @@ Based on past programmes — if we've missed a year we spent together, do let us
 
 ## About the venue
 
-A former shared event venue of the Pláne Badacsony wine terrace in Sárkányvölgy.
+A former joint event venue of the Pláne Badacsony wine terrace in Sárkányvölgy.
 
 Not a separate winery, but a former shared venue of Pláne.
 
@@ -2144,7 +2144,7 @@ We don't have up-to-date information on the venue's opening hours.
 
 https://szentgyorgyhegyhajnalig.com/en/places/korabbi-kiss.html
 
-Kiss Borpince was among the hill's panoramic wine venues in past programmes. Past Hajnalig programmes, contact information and coverage.
+Kiss Borpince was among the hill's wine venues with sweeping views in past programmes. Past Hajnalig programmes, contact information and coverage.
 
 All places
 
@@ -2156,7 +2156,7 @@ Kiss Pince vineyard rows from the original site · Photo source: Hajnalig – or
 
 2 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2020
 
@@ -2166,7 +2166,7 @@ Based on past programmes — if we've missed a year we spent together, do let us
 
 ## About the venue
 
-Kiss Borpince was among the hill's panoramic wine venues in past programmes.
+Kiss Borpince was among the hill's wine venues with sweeping views in past programmes.
 
 According to a 2022 HírBalaton article, Mónika Kiss-Rába's father, István Kiss, founded Szent György Pince és Étterem in 1986.
 
@@ -2200,7 +2200,7 @@ A detail from the illustrated Hajnalig map.
 
 1 vintage in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -2241,7 +2241,7 @@ Magashegy Pincészet estate photograph · Photo source: Magashegy Pincészet
 
 3 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -2302,7 +2302,7 @@ A selection of Gyula Szarka's wines (2018), not a venue photograph · Photo sour
 
 1 vintage in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -2339,7 +2339,7 @@ Szent György Pince és Étterem · Photo source: Szent György-hegy municipalit
 
 3 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -2385,7 +2385,7 @@ Taberna Infinito – restaurant and botanical garden · Photo source: Taberna In
 
 2 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -2444,7 +2444,7 @@ Varga Pince exterior · Photo source: Restaurant Guru
 
 1 vintage in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -2488,7 +2488,7 @@ Photo source: Kutyakaparó event photo; credit to be confirmed
 
 8 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -2547,7 +2547,7 @@ All places
 
 4 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2023
 
@@ -2579,9 +2579,9 @@ The playful little place, affectionately known as the “Llamateka”, is cheerf
 
 ### The beginnings
 
-All the winemakers featured at La Llama are passionate, knowledgeable and inspiring people, with wonderful stories and methods behind their wines.
+All the winemakers featured at La Llama are passionate, knowledgeable and inspiring people, each with a wonderful story and a distinctive way of making wine.
 
-Founders Carine and Jordi come from creative backgrounds in film and wanted to express their creativity in another field. Always open to learning and to trying something new, different and exciting, they saw the chance to step into the world of wine in these natural surroundings and knew they had to give both winemaking and a wine shop a go. And so La Llama Lounge was born on these beautiful hills.
+Founders Carine and Jordi have a creative background in the film industry and wanted to express their creativity in another field. Always open to learning and to trying something new, different and exciting, they saw the chance to step into the world of wine in these natural surroundings and knew they had to try their hand at both winemaking and running a wine shop. And so La Llama Lounge was born on these beautiful hills.
 
 “It's meant a huge amount of learning, with its bumps and challenges, but how wonderful it is to create something new with the community of Szent György-hegy and in harmony with nature,” say Carine and Jordi. With Catalan and French/Australian/Hungarian roots, they love to focus on these regions, sourcing and sharing their distinctive wines.
 
@@ -2626,7 +2626,7 @@ All places
 
 8 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -2654,9 +2654,9 @@ The story of Molnár Pince stretches across generations. It begins with the fath
 
 In the neglected upper part of the plot, they planted about 1,000 square metres of Olaszrizling, which was popular at the time.
 
-In 2015 Péter decided to carry on his father's hobby and bought another three hectares on the Kisapáti and Raposka sides of the hill. He brought the neglected old vineyards back into cultivation and revived the estate. Today the family works with six varieties: Olaszrizling, Riesling, Pinot Gris, Sauvignon Blanc, Chardonnay and Irsai Olivér.
+In 2015 Péter decided to carry on his father's hobby and bought another three hectares on the Kisapáti and Raposka sides of the hill. He brought the neglected old vineyards back into cultivation and breathed new life into the estate. Today the family works with six varieties: Olaszrizling, Riesling, Pinot Gris, Sauvignon Blanc, Chardonnay and Irsai Olivér.
 
-Péter's aim, and that of the estate, is to make the estate serve the family, not the family serve the estate. He wants to keep it in a way that brings joy, good cheer and togetherness to the family, his children and, one day, his grandchildren.
+Péter wants the estate to serve the family, not the family serve the estate. He wants to keep it in a way that brings joy, good cheer and togetherness to the family, his children and, one day, his grandchildren.
 
 He thinks similarly about their wines, always wishing them to be fresh and lively.
 
@@ -2693,7 +2693,7 @@ All places
 
 6 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2021
 
@@ -2721,7 +2721,7 @@ Stílusos Borimádók · 2026 · Event guide
 
 ## About the venue
 
-Napsárkán is a winery with an environmentally conscious, holistic and organic outlook. They make wine in small quantities, aiming for all the more naturalness and quality. They respect nature and take into account what they see as the laws of the universe.
+Napsárkán is a winery with an environmentally conscious, holistic and organic outlook. They make wine in small quantities, with an emphasis on natural methods and high quality. They respect nature and take into account what they see as the laws of the universe.
 
 The estate has a long history: grapes have been grown on the southern slopes of Szent György-hegy for almost a hundred years. Napsárkán is now run by Tünde Szabó, who believes in the naturalness of grapes and wine, in their spiritual, all-pervading power and their positive influence on life. The vines they harvest today are almost fifty years old.
 
@@ -2733,7 +2733,7 @@ In Tünde's own work she seeks a higher awareness and strength through her wines
 
 ### The wines and nature
 
-Tünde and her family welcome visitors with a wide range of wines: Müller-Thurgau, Chardonnay, Olaszrizling, Riesling, Hárslevelű, Pinot Noir rosé and reds. The wines are made in both reductive and barrel-aged styles. They grow the grapes and make their wines as naturally as possible, without artificial flavours, fragrances or colours, aiming to let the distinctive character of the fruit and the site shine through.
+Tünde and her family welcome visitors with a wide range of wines: Müller-Thurgau, Chardonnay, Olaszrizling, Riesling, Hárslevelű, Pinot Noir rosé and reds. The wines are made in both reductive and barrel-aged styles. They grow the grapes and make their wines as naturally as possible, without artificial flavours, fragrances or colours, aiming to let the distinctive character of the fruit and its terroir shine through.
 
 Keeping close to nature, the estate has insects, birds, a dog and a cat among its helpers in the vineyard. For sustainability's sake, the family tries to source everything from local producers, leaving a smaller ecological footprint. As Tünde says, “nature comes first”!
 
@@ -2776,7 +2776,7 @@ All places
 
 8 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -2812,7 +2812,7 @@ VisitBalaton365 · 2024 · Event review A report on Matiné 2024.
 
 ## About the venue
 
-Attila came to the Tapolca Basin as a young student on a school assignment. From then on his fate was sealed. As students, his friends and he had one thing on their minds: going for a beer. On the way they met an elderly local gentleman who was horrified when they asked where the nearest pub serving beer was.
+Attila came to the Tapolca Basin as a young student on a school assignment. From then on his fate was sealed. Like any students, he and his friends had one thing on their minds: going for a beer. On the way they met an elderly local gentleman who was horrified when they asked where the nearest pub serving beer was.
 
 Beer, in a wine region? A grave offence! And so the elderly gentleman invited Attila and his friends to his estate on the slopes of Tóti-hegy for a glass of wine together. Beneath the arbour, enjoying the cellar's cool Olaszrizling and the wonderful view of Szent György-hegy, Attila made a wish: if everything turned out the way he hoped, he'd have his own vines and cellar on this very hill, make his own wine there, and drink it beneath the walnut tree over good conversations.
 
@@ -2820,7 +2820,7 @@ That dream has now come true. “Ask, and it shall be given,” Attila believes.
 
 But where did the name Napvirág come from? Attila is also trained as a biology teacher and, as he tells us, has a great love of flowers. One of his favourites is the little yellow flower known as napvirág. It makes you smile just to look at it, and that's why he chose it as the name.
 
-Attila restored the land, cellars and houses he had bought, and they now shine in all their beautiful splendour. The house dates back a hundred years, the cellar even further, probably to the 1840s. Just imagine how many glasses have been raised here over the years!
+Attila restored the land, cellars and houses he had bought, and they now shine in all their former glory. The house dates back a hundred years, the cellar even further, probably to the 1840s. Just imagine how many glasses have been raised here over the years!
 
 ### An outlook
 
@@ -2880,7 +2880,7 @@ All places
 
 9 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -2914,7 +2914,7 @@ Borsmenta · Interview In Emese Nyári's own words.
 
 ## About the venue
 
-Anyone who has ever sat beneath the purple wisteria arbour at Nyári Pince — particularly when it is in bloom and everything is bathed in purple — and drunk at least a glass of wine will surely have had a small taste of timelessness. One of Szent György-hegy's iconic family wineries is special for more than its wines: of all the wine terraces, this may be the one with the highest view.
+Anyone who has ever sat beneath the purple wisteria arbour at Nyári Pince — particularly when it is in bloom and everything is bathed in purple — and drunk at least a glass of wine will surely have had a small taste of timelessness. One of Szent György-hegy's iconic family wineries is special for more than its wines: this may well be the highest of the hill’s wine terraces, with views to match.
 
 The cellar's story goes back to 1978, when the Nyári family began growing grapes and making wine on the hill. Today the second and third generations guide the estate: Ödön Nyári and his daughter Emese, together with Emese's partner Gyula. Ödön mainly looks after sales, while Emese oversees work in the vineyard.
 
@@ -2982,7 +2982,7 @@ Photo source: Original Hajnalig photograph
 
 4 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2023
 
@@ -3024,7 +3024,7 @@ Website pal-wines.com Facebook Instagram Google Maps
 
 https://szentgyorgyhegyhajnalig.com/en/places/palko.html
 
-A newer local winery with flexible visits by arrangement. Find visiting and contact information.
+A newer local winery with visits by arrangement. Find visiting and contact information.
 
 All places
 
@@ -3032,7 +3032,7 @@ All places
 
 2 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2025
 
@@ -3056,7 +3056,7 @@ Zsolt Palkó has family ties to Szent György-hegy: his wife's family comes from
 
 Since 2019 he has tended a Furmint vineyard on the Hegymagas side of the hill. It has become one of his flagship wines — an absolute must if you're coming for a tasting! The winery itself moved up onto the hill in 2024; since then, a lovely little cellar on the southern side has welcomed visitors.
 
-### An outlook, and the wines
+### Philosophy and wines
 
 For Zsolt, wine is a joint creation of nature and people.
 
@@ -3100,7 +3100,7 @@ All places
 
 8 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2019
 
@@ -3136,7 +3136,7 @@ Pap Wines, an artisan winery making vins de garage, is the outcome of many fortu
 
 A long-held dream came true eight years before the portrait was written, when they decided to move to Balaton and found a winery. They created a biodynamic garden beside the house. Much of the produce for the little summer vegetarian garden restaurant they later opened next to the winery came from it. Karina and Áron found their home in this beautiful landscape, where they could fulfil their passion for wine and enjoy the pleasure of working in nature.
 
-They make a small range of wines to a high standard, revealing the exceptional qualities of the region.
+They make a small range of high-quality wines, revealing the exceptional qualities of the region.
 
 Their 2.8 hectares of vineyards are tended with minimal intervention, to bring the best out of the terroir and the vintage. They believe that with the right cultivation, the lie of the land and the volcanic soil of Szent György-hegy create singular wines true to their region. Basalt-rich volcanic soil, fertile slopes facing Balaton and preserved biodiversity together make this a wine region with distinctive vineyards.
 
@@ -3185,7 +3185,7 @@ All places
 
 9 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -3221,11 +3221,11 @@ Bortársaság magazin · Wine merchant's feature Kéknyelű 2020.
 
 Wherever in the world Bálint Földi finds himself, his heart draws him home to Szent György-hegy.
 
-It is no accident that he bought his first plot here: three-tenths of a hectare of Kéknyelű vines, with a charming press house. Though the path that led him here was a winding one. Born in Tapolca, Bálint long imagined his life as an athlete and épée fencer, competing in the national youth squad. At twenty-one he took stock and decided it wouldn't provide a living, so he switched to economics college — but that wasn't his final destination either. Inspiration came one Sunday morning, almost as in a fairy tale. Lying in bed, he saw an already celebrated Balaton winemaker on television. His name was Mihály Figula. Bálint says that, in that instant, he knew he wanted to make wine. He couldn't understand why it hadn't occurred to him sooner. The University of Horticulture followed, then work experience in New Zealand with his good friend and fellow winemaker Vivien Ujvári, and finally a return to the Badacsony wine region. He's lived and worked here ever since and has no thought of making wine anywhere else. His particular fascination is Kéknyelű, a curiosity unique to the region: he grows, researches and tastes the variety. Kéknyelű grows on his steep slope of Szent György-hegy, too, and his particular goal is to make individual-vineyard wines in time.
+It is no accident that he bought his first plot here: three-tenths of a hectare of Kéknyelű vines, with a charming press house. Though the path that led him here was a winding one. Born in Tapolca, Bálint long imagined his life as an athlete and épée fencer, competing in the national youth squad. At twenty-one he took stock and decided it wouldn't provide a living, so he switched to economics college — but that wasn't his final destination either. Inspiration came one Sunday morning, almost as in a fairy tale. Lying in bed, he saw an already celebrated Balaton winemaker on television. His name was Mihály Figula. Bálint says that, in that instant, he knew he wanted to make wine. He couldn't understand why it hadn't occurred to him sooner. The University of Horticulture followed, then work experience in New Zealand with his good friend and fellow winemaker Vivien Ujvári, and finally a return to the Badacsony wine region. He's lived and worked here ever since and has no thought of making wine anywhere else. His particular fascination is Kéknyelű, a curiosity unique to the region: he grows, researches and tastes the variety. Kéknyelű grows on his steep slope of Szent György-hegy, too, and his particular goal is to make single-vineyard wines in time.
 
 ### The press house
 
-“Since 2013 I've been the custodian of the more than two-hundred-year-old vinekeeper's house below Vércse-szirt. Tending by hand the few hundred Kéknyelű vines clinging to the steep hillside behind it is a genuine challenge every year. But it's through wines from such extraordinary places that you really understand why the people living on Szent György-hegy have been growing vines for thousands of years. I believe the terroir and the grape variety need to complement each other in the wine. I make my wines through guided spontaneous fermentation; the technique is always determined by the particular vintage and the grapes harvested,” says Bálint, who above all wants to make drinkable, endearing wines. Alongside his own small vineyard, he has been the winemaker at Sabar Pince in Káptalantóti since 2016, and his respect for the terroir and nature, combined with his modern approach, can be felt in those wines too.
+“Since 2013 I've been the custodian of the more than two-hundred-year-old vinekeeper's house below Vércse-szirt. Tending by hand the few hundred Kéknyelű vines clinging to the steep hillside behind it is a genuine challenge every year. But it's through wines from such extraordinary places that you really understand why the people living on Szent György-hegy have been growing vines for thousands of years. I believe the terroir and the grape variety need to complement each other in the wine. I make my wines through guided spontaneous fermentation; the technique is always determined by the particular vintage and the grapes harvested,” says Bálint, who above all wants to make wines that are easy to drink and easy to love. Alongside his own small vineyard, he has been the winemaker at Sabar Pince in Káptalantóti since 2016, and his respect for the terroir and nature, combined with his modern approach, can be felt in those wines too.
 
 ## Visiting information
 
@@ -3260,7 +3260,7 @@ All places
 
 8 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2018
 
@@ -3300,7 +3300,7 @@ Szászi Birtok and the Szászi name are something of an institution, not only on
 
 This is a true family winery, one of those increasingly rare places where several generations work together.
 
-The head of the family, Endre Szászi, is always keeping an eye on things, roaming the hill and the vineyards: one minute he'll turn up where the vines are being pruned, the next he'll be greeting newcomers in the restaurant. His wife Heni is taking an ever greater part in shaping the look of the wines. The beautifully composed textured paintings behind the new labels are her own work. The younger Endre can often be found in the cosy wine shop, particularly in summer, when life is always merry and noisy beneath the enormous walnut trees at the foot of the vineyard rows.
+The head of the family, Endre Szászi, is always keeping an eye on things, roaming the hill and the vineyards: one minute he'll turn up where the vines are being pruned, the next he'll be greeting newcomers in the restaurant. His wife Heni is taking an ever greater part in shaping the visual identity of the wines. The beautifully composed textured paintings behind the new labels are her own work. The younger Endre can often be found in the cosy wine shop, particularly in summer, when life is always merry and noisy beneath the enormous walnut trees at the foot of the vineyard rows.
 
 But how did it all begin? Endre Szászi grew up in Szigliget and went on to study winemaking, following in his father's footsteps. His father worked at the Badacsony State Farm and as cellar master at the Eszterházy estate in Szigliget, but sadly died very young. Endre's real learning began later, out on the land; there was much he had to work out for himself: getting to know the site, its terroir, caring for and protecting the environment, and farming the vines strictly organically. In 2009 the estate was named Organic Farm of the Year. Harvest is by hand, and the grapes reach the cellar undamaged. Processing is gentle, using temperature-controlled tanks and a pneumatic press.
 
@@ -3351,7 +3351,7 @@ Photo source: Tarányi × John’s Pub event photograph; credit to be confirmed
 
 4 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2020
 
@@ -3405,7 +3405,7 @@ All places
 
 6 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2021
 
@@ -3435,7 +3435,7 @@ We Love Balaton · Venue recommendation
 
 Zöldülő Terasz is a family-run winery whose winemaking tradition stretches back several generations, beginning with Grandfather.
 
-Tamás Boldizsár learned the craft and beauty of winemaking from his family, and fell in love with gardening too. His wife Vivi takes great pleasure in using what Tamás grows. Here you can taste jams and syrups they make themselves, from their own fruit.
+Tamás Boldizsár learned the craft and joys of winemaking from his family, and fell in love with gardening too. His wife Vivi takes great pleasure in using what Tamás grows. Here you can taste jams and syrups they make themselves, from their own fruit.
 
 Quality isn't the only thing that matters when choosing ingredients; sustainability does too. If they haven't grown something themselves, you can be sure it's Hungarian produce, from another local small grower's garden.
 
@@ -3489,7 +3489,7 @@ Photo source: Zsili Lab exhibition; credit to be confirmed
 
 3 vintages in the Hajnalig story
 
-Vintages shared
+Our shared vintages
 
 - 2024
 

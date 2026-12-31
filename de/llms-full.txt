@@ -146,7 +146,7 @@ Nicht der Winzer macht den Wein. Er steht der Natur lediglich zur Seite.
 
 ### 2HA
 
-2HA ist ein leidenschaftliches Ein-Mann-Unternehmen, angetrieben von der Lust am Experimentieren, am Schaffen und am ganz eigenen Weg.
+2HA ist ein leidenschaftliches Einmannbetrieb, angetrieben von der Lust am Experimentieren, am Schaffen und am ganz eigenen Weg.
 
 ### Szászi Birtok
 
@@ -286,7 +286,7 @@ Hier gibt es einen DJ, der in indischen Küchen in London und Ungarn gelernt hat
 
 Und natürlich gibt es die Einheimischen, die den Berg seit Generationen prägen, die Verbindung zu Reben und Natur bewahren und Neuankömmlingen helfen, hier Fuß zu fassen.
 
-Gespräche und Begegnungen ranken sich hier um den Wein: Auf Weinterrassen, unter Lauben und am Ende der Rebzeilen findest du uns und die Weine des Berges.
+Gespräche und Begegnungen drehen sich hier um den Wein: Auf Weinterrassen, unter Lauben und am Ende der Rebzeilen findest du uns und die Weine des Berges.
 
 ## Wein
 
@@ -320,7 +320,7 @@ Orte entdecken
 
 https://szentgyorgyhegyhajnalig.com/de/places.html
 
-Entdecke Orte und Menschen vergangener Hajnalig-Jahre: durchsuche das Verzeichnis, finde Besuchsinformationen und vergangene Programme.
+Entdecke Orte und Menschen vergangener Hajnalig-Jahre: finde heraus, wann ein Besuch möglich ist, und stöbere in früheren Programmen.
 
 # Orte
 
@@ -526,7 +526,7 @@ Früher dabei · 2018
 
 https://szentgyorgyhegyhajnalig.com/de/hajnalig.html
 
-Szent György-hegy Hajnalig, 5. Juni 2027. Termin speichern, praktische Hinweise und die illustrierte Karte von 2026.
+Szent György-hegy Hajnalig, 5. Juni 2027. Merke dir den Termin vor, finde praktische Hinweise und entdecke die illustrierte Karte von 2026.
 
 # Szent György-hegy Hajnalig
 
@@ -594,17 +594,17 @@ Lerne Matiné kennen
 
 https://szentgyorgyhegyhajnalig.com/de/matine.html
 
-Das gemeinschaftliche Tagestreffen am Szent György-hegy. Frühere Programme und aktuelle Neuigkeiten.
+Ein Treffen der Gemeinschaft am Szent György-hegy, das tagsüber stattfindet. Frühere Programme und aktuelle Neuigkeiten.
 
 # Szent György-hegy Matiné
 
-Unser kleiner herbstlicher Bruder, vom Mittag bis in den Abend — der Termin für 2027 folgt.
+Unser kleiner Bruder im Herbst, vom Mittag bis in den Abend — der Termin für 2027 folgt.
 
 Für Kleine und Große, von Mittag bis Sonnenuntergang — WEINE • PICKNICK • JONGLEURE • MUSIK • BEGEGNUNGEN
 
 In den letzten Jahren ist uns der kleine Bruder des Szent György-hegy HAJNALIG besonders ans Herz gewachsen: unser MATINÉ Anfang September. Dann kann man von Mittag bis Sonnenuntergang über den Berg streifen, gute Weine und köstliche Kleinigkeiten probieren, plaudern und im Schatten verweilen.
 
-Kommt mit der Familie, mit Freunden oder zu zweit und streift über den Berg! Wir haben dieses Treffen bei Tageslicht sehr ins Herz geschlossen, es ist beinahe zu einem Fest unserer Gemeinschaft geworden. Die Aufregung der Weinlese verstärkt die Stimmung noch. Auf dem Berg geht es zu dieser Zeit ein wenig turbulenter zu: Traktoren, Lesekisten, der Duft gärenden Mosts in der Luft … und vielleicht könnt ihr sogar davon kosten.
+Kommt mit der Familie, mit Freunden oder zu zweit und streift über den Berg! Wir haben dieses Treffen am Tag sehr ins Herz geschlossen, es ist beinahe zu einem Fest unserer Gemeinschaft geworden. Die Aufbruchsstimmung der Weinlese gibt dem Treffen noch mehr Reiz. Auf dem Berg geht es zu dieser Zeit ein wenig turbulenter zu: Traktoren, Lesekisten, der Duft gärenden Mosts in der Luft … und vielleicht könnt ihr sogar davon kosten.
 
 Das ist Szent György-hegy MATINÉ!
 
@@ -620,7 +620,7 @@ Das ist Szent György-hegy MATINÉ!
 
 ### Mit Unterstützung von HelloParks
 
-Am 5. September bereiten die Keller am Berg wieder einen ganzen Tag des entspannten Miteinanders vor. Gärten und Terrassen begrüßen alle im Zeichen der offenen Weinkeller. Es gibt Weinverkostungen, Picknicks, Schatzsuchen, Zeit im Gras, Akustikkonzerte, Weinquiz, Weintattoos, einen Kräuterworkshop, Live-Malerei und eine Feuershow. Wundert euch nicht, wenn euch jemand auf Stelzen entgegenkommt oder riesige Seifenblasen im Wind schweben!
+Am 5. September laden die Weingüter am Berg wieder zu einem ganzen Tag voller entspannter Begegnungen ein. Gärten und Terrassen begrüßen alle im Zeichen der offenen Weinkeller. Es gibt Weinverkostungen, Picknicks, Schatzsuchen, Zeit im Gras, Akustikkonzerte, Weinquiz, Weintattoos, einen Kräuterworkshop, Live-Malerei und eine Feuershow. Wundert euch nicht, wenn euch jemand auf Stelzen entgegenkommt oder riesige Seifenblasen im Wind schweben!
 
 Diesmal machen 16+1 Orte mit; für alle, die weitermachen möchten, gibt es am Fuß des Berges eine Afterparty.
 
@@ -630,7 +630,7 @@ Die Veranstalter empfehlen diesen Tag von Herzen allen, die einfach einmal absch
 
 Verbringt den Tag am Berg, natürlich mit Familie und Freunden. Verkostungen bei Hóbor Pince, Naturweine auf der Terrasse von Bencze Birtok, herrliche Aussicht bei Szászi Birtok, Tischtennis und Schaukel (natürlich mit einem Glas Wein) bei Horváth Pince, Livemusik im Garten von Borbolt a völgyben, internationale Weine auf der Terrasse von La Llama Lounge, Aussicht und Picknicks bei Killer Pince, Schaum- und Rotweine auf der 2HA-Terrasse, gutes Essen und Weine bei Pál Pince, gute Musik und vegetarische Häppchen im Hausrestaurant von Pap Wines, familiäre Atmosphäre bei Molnár Pince, Konzert und Verkostung auf der Weinterrasse Pláne Badacsony, Akkordeon bei Boksay Pince, gute Weine und Gespräche bei Zsolt Palkó und um 20.30 Uhr eine Feuershow am Berg!
 
-Eine vorherige Anmeldung ist nicht nötig. Das Verkostungsglas bekommt ihr an jedem Ort für 3.000 HUF; damit unterstützt ihr auch die Veranstaltung. Insgesamt bereiten wir 1.500 Gläser vor, darunter 500 limitierte Exemplare mit MATINÉ-Logo.
+Eine vorherige Anmeldung ist nicht nötig. Das Verkostungsglas bekommt ihr an jedem teilnehmenden Veranstaltungsort für 3.000 HUF; damit unterstützt ihr auch die Veranstaltung. Insgesamt bereiten wir 1.500 Gläser vor, darunter 500 limitierte Exemplare mit MATINÉ-Logo.
 
 Gläser gibt es an allen teilnehmenden Orten, die MATINÉ-Gläser mit Logo jedoch nur hier:
 
@@ -648,7 +648,7 @@ https://fb.me/e/5MaJ556fE
 
 • Was erwartet mich?
 
-MATINÉ ist der kleine Bruder von HAJNALIG bei Tageslicht; die Keller öffnen von Mittag bis 20 Uhr. Kommt mit Freunden, Familie und gern auch mit den Kleinen, probiert Weine und geht ausgiebig spazieren. Picknicks, köstliche Häppchen, gute Weine und schöne Gärten erwarten euch. Ganz entspannt: probieren, wandern und abschalten.
+MATINÉ ist der kleine Bruder von HAJNALIG, der tagsüber stattfindet; die Keller öffnen von Mittag bis 20 Uhr. Kommt mit Freunden, Familie und gern auch mit den Kleinen, probiert Weine und geht ausgiebig spazieren. Picknicks, köstliche Häppchen, gute Weine und schöne Gärten erwarten euch. Ganz entspannt: probieren, wandern und abschalten.
 
 • Kostet der Eintritt etwas?
 
@@ -666,7 +666,7 @@ Ja, wirklich. Es ist ein Treffen bei Tageslicht; nach acht versuchen wir, den Be
 
 Nicht überall, bringt also Bargeld mit — zumindest für das Verkostungsglas.
 
-• Wie komme ich herum?
+• Wie komme ich von Ort zu Ort?
 
 Ihr könnt mit dem Auto kommen, lasst es aber bitte auf den Parkplätzen stehen. Mit dem Zug steigt ihr in Kisapáti-Nemesgulács aus; von dort sind es 20 Minuten zu Fuß bis zum Berg. Wer lieber ein Taxi nimmt, findet hier Telefonnummern.
 
@@ -704,7 +704,7 @@ Ihr könnt mit dem Auto kommen, lasst es aber bitte auf den Parkplätzen stehen.
 
 Vollständiges Programm 2026 (Ungarisch)
 
-5. Juni 2027 · Szent György-hegy Hajnalig — wir bereiten uns schon auf den nächsten Sommer vor, tragt ihn euch auch in den Kalender ein!
+5. Juni 2027 · Szent György-hegy Hajnalig — wir bereiten uns schon auf den nächsten Sommer vor, merkt euch den Termin im Kalender vor!
 
 Trag dir den Termin ein!
 
@@ -725,7 +725,7 @@ Artikel, Interviews und Veranstaltungstipps rund um den Szent György-hegy und s
 
 # Presse
 
-Artikel, Interviews und Veranstaltungstipps vom Berg.
+Artikel, Interviews und Veranstaltungstipps rund um den Berg.
 
 ## Der Berg in der Presse
 
@@ -757,7 +757,7 @@ Magyar Mezőgazdaság · 2023
 
 Turizmus Online · 2023
 
-### Zum sechsten Mal den Sommer eröffnen
+### Eröffnet zum sechsten Mal den Sommer
 
 LikeBalaton · 2024
 
@@ -836,7 +836,7 @@ Ort
 - [Csodálatos MagyarországCsodálatos Magyarország · 2026Szent György-hegy Matiné 2026](https://csodalatosmagyarorszag.hu/programok/gasztro-programok/szent-gyorgy-hegy-matine-2026/)
 - [VisitBalaton365VisitBalaton365 · 2026Matiné – Veranstaltungstipp](https://visitbalaton365.hu/programajanlo/szent-gyorgy-hegy-matine-2026)
 - [Magyar MezőgazdaságMagyar Mezőgazdaság · 2023Von Sonnenschein bis Vollmond](https://magyarmezogazdasag.hu/2023/05/05/napsutestol-teliholdig-hatodik-alkalommal-indul-szent-gyorgy-hegy-hajnalig/)
-- [Turizmus OnlineTurizmus Online · 2023Zum sechsten Mal den Sommer eröffnen](https://turizmusonline.hu/cikkek/gasztro/hatodjara_inditja_a_nyarat_a_szent_gyorgy_hegy_hajnalig.html)
+- [Turizmus OnlineTurizmus Online · 2023Eröffnet zum sechsten Mal den Sommer](https://turizmusonline.hu/cikkek/gasztro/hatodjara_inditja_a_nyarat_a_szent_gyorgy_hegy_hajnalig.html)
 - [LikeBalatonLikeBalaton · 2024Das Jahr des Drachen](https://likebalaton.hu/telepules/tapolca/programok/szent-gyorgy-hegy-hajnalig-2024-a-sarkany-eve-326994/)
 - [PapagenoPapageno · 2022Weine, Ausblicke und Musik (Anzeige)](https://papageno.hu/promocio/2022/06/borok-panorama-zene-nyisd-a-nyarat-a-szent-gyorgy-hegyen/)
 - [RoadsterRoadsterSALT und Bencze Birtok – Abendessen](https://roadster.hu/salt-es-bencze-birtok-vacsora/)
@@ -903,7 +903,7 @@ Termine, Quellen und maschinenlesbare Ortsinformationen zu Szent György-hegy Ha
 
 Fakten und Informationen
 
-# Der Berg und seine Treffen
+# Der Berg und seine Veranstaltungen
 
 Ein Nachschlagewerk zu Szent György-hegy Hajnalig und Matiné, den Orten vergangener Jahre und aktuellen Veranstaltungsinformationen.
 
@@ -994,7 +994,7 @@ Alle Orte
 
 8 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -1020,7 +1020,7 @@ Das Programm für Hajnalig 2027 (5. Juni) ist in Vorbereitung.
 
 Aus dem Ungarischen übersetzte Auszüge. Die Originalartikel sind verlinkt.
 
-> „Sein Körper füllt den Mund, die Säure ist besonders lebhaft, die Tannine wirken kräftig und maskulin.“
+> „Er hat einen vollen, mundfüllenden Körper, die Säure ist besonders lebhaft, die Tannine wirken kräftig und maskulin.“
 
 WineArtCulture · Weinverkostung Tabunello 2018.
 
@@ -1030,19 +1030,19 @@ VisitBalaton365 · 2024 · Veranstaltungsbericht Ein Bericht über Matiné 2024.
 
 ## Über diesen Ort
 
-2HA ist ein leidenschaftliches Ein-Mann-Unternehmen, angetrieben von der Lust am Experimentieren, am Schaffen und am ganz eigenen Weg.
+2HA ist ein leidenschaftliches Einmannbetrieb, angetrieben von der Lust am Experimentieren, am Schaffen und am ganz eigenen Weg.
 
-Der Besitzer und Winzer glaubt nicht an Konventionen, sondern an Entwicklung. Für ihn zählen das Lernen und die Bereitschaft, Dinge immer wieder zu hinterfragen. Vielleicht ist es kein Zufall, dass der aus der Toskana bekannte Sangiovese gerade bei ihm eine Heimat gefunden hat. Am Südhang des Szent György-hegy, im vom See reflektierten Sonnenlicht und auf vulkanischem Boden, fühlt er sich mindestens so wohl wie in Italien.
+Der Besitzer und Winzer glaubt mehr an Weiterentwicklung als an Konventionen. Für ihn zählen das Lernen und die Bereitschaft, Dinge immer wieder zu hinterfragen. Vielleicht ist es kein Zufall, dass der aus der Toskana bekannte Sangiovese gerade bei ihm eine Heimat gefunden hat. Am Südhang des Szent György-hegy, im vom See reflektierten Sonnenlicht und auf vulkanischem Boden, fühlt er sich mindestens so wohl wie in Italien.
 
 ### Die Anfänge
 
-Dabei beginnt jeder Artikel mit derselben Geschichte: Eigentlich wollte Csaba nur Pferde im Balaton-Oberland halten. Oft ritt er vom Káli-Becken in Richtung Szent György-hegy und kannte die Gegend gut. Sein damaliger Nachbar, Onkel Sanyi, hatte großen Anteil an allem, was folgte: 2002 rief er Csaba an, das Nachbargrundstück stehe zum Verkauf. Csaba sagte fast ungesehen zu. Zum Grundstück gehörten aber auch Reben, und zwar nicht wenige. Vor allem Welschriesling, etwas Blaufränkisch. Aus den Pferden und Weiden wurde nichts — dafür entstand ein Weingut. Die Südhänge mit ihrem herrlichen Ausblick, zunächst ein Hektar, dann zwei und schließlich vier, verlangten geradezu nach Reben und Wein. Csaba fügte sich. Nicht, dass ihm das besonders schwergefallen wäre: Er liebte Wein ohnehin, vor allem die Rotweine der Toskana. Wenn er kann, fährt er auch heute mehrmals im Jahr dorthin, manchmal nur für einen Tag, um nach den Reben zu sehen. Sein Berater Alfredo Tocchini kommt zweimal im Jahr aus der Toskana, damit sie gemeinsam die Weine verkosten können.
+Dabei beginnt jeder Artikel mit derselben Geschichte: Eigentlich wollte Csaba nur Pferde im Balaton-Oberland halten. Oft ritt er vom Káli-Becken in Richtung Szent György-hegy und kannte die Gegend gut. Sein damaliger Nachbar, Onkel Sanyi, hatte großen Anteil an allem, was folgte: 2002 rief er Csaba an, das Nachbargrundstück stehe zum Verkauf. Csaba sagte sofort zu, fast ohne das Grundstück gesehen zu haben. Zum Grundstück gehörten aber auch Reben, und zwar nicht wenige. Vor allem Welschriesling, etwas Blaufränkisch. Aus den Pferden und Weiden wurde nichts — dafür entstand ein Weingut. Die Südhänge mit ihrem herrlichen Ausblick, zunächst ein Hektar, dann zwei und schließlich vier, verlangten geradezu nach Reben und Wein. Csaba fügte sich. Nicht, dass ihm das besonders schwergefallen wäre: Er liebte Wein ohnehin, vor allem die Rotweine der Toskana. Wenn er kann, fährt er auch heute mehrmals im Jahr dorthin, manchmal nur für einen Tag, um nach den Reben zu sehen. Sein Berater Alfredo Tocchini kommt zweimal im Jahr aus der Toskana, damit sie gemeinsam die Weine verkosten können.
 
-„Den Anfang des Weinguts datiere ich auf Mai 2003. Damals haben wir die ersten Reben selbst gepflanzt. Ursprünglich wollte ich ein Fass Rot- und ein Fass Weißwein machen, es sollte kein kommerzieller Betrieb werden“, erzählt er. Seine erste eigene Pflanzung bestand aus 300 Sangiovese-Rebstöcken aus der Toskana, gerade genug für ein Fass. „Ich liebte den Rotwein, den Geschmack, den ich aus der Toskana kannte. Er war anders als der der in Ungarn vertrauten französischen Sorten. Ich wusste, dass er hier am Szent György-hegy einen guten Standort haben würde“, sagt er. Der Rest ist fast Geschichte: Auf die ersten 300 folgten viele Tausend Rebstöcke. Der Sangiovese-Versuchsweinberg entstand, auch wenn es noch zehn Jahre dauerte, bis die Sorte in das nationale Register aufgenommen wurde. Der daraus gekelterte Rotwein, den man bei 2HA unbedingt probieren sollte, wird seitdem unter dem Namen Tabunello verkauft.
+„Den Anfang des Weinguts datiere ich auf Mai 2003. Damals haben wir die ersten Reben selbst gepflanzt. Ursprünglich wollte ich ein Fass Rot- und ein Fass Weißwein machen, es sollte kein kommerzieller Betrieb werden“, erzählt er. Seine erste eigene Pflanzung bestand aus 300 Sangiovese-Rebstöcken aus der Toskana, gerade genug für ein Fass. „Ich liebte den Rotwein, den Geschmack, den ich aus der Toskana kannte. Er war anders als bei den in Ungarn vertrauten französischen Sorten. Ich wusste, dass er hier am Szent György-hegy einen guten Standort haben würde“, sagt er. Der Rest ist fast Geschichte: Auf die ersten 300 folgten viele Tausend Rebstöcke. Der Sangiovese-Versuchsweinberg entstand, auch wenn es noch zehn Jahre dauerte, bis die Sorte in das nationale Register aufgenommen wurde. Der daraus gekelterte Rotwein, den man bei 2HA unbedingt probieren sollte, wird seitdem unter dem Namen Tabunello verkauft.
 
 ### Experimentieren und lernen
 
-Nicht nur das ist gleich geblieben. Csaba war von Anfang an konsequent bei seinen Etiketten und bei der Sortenwahl. Neben Sangiovese wachsen auf dem Weingut Welschriesling, Grauburgunder, Merlot, Cabernet Franc und Shiraz. „Hier muss man einen Riesling haben, etwas, womit die Leute vergleichen können. Wenn sie ihn probieren und den Unterschied bemerken, werden sie auch die großen Rotweine kosten“, sagt er. Die Erträge werden streng begrenzt: Im Durchschnitt ergibt der Ertrag von zwei Rebstöcken eine Flasche Wein.
+Nicht nur das ist gleich geblieben. Csaba war von Anfang an konsequent bei seinen Etiketten und bei der Sortenwahl. Neben Sangiovese wachsen auf dem Weingut Welschriesling, Grauburgunder, Merlot, Cabernet Franc und Shiraz. „Hier muss man einen Riesling haben, etwas, womit die Leute vergleichen können. Wenn sie ihn probieren und den Unterschied bemerken, werden sie auch die großen Rotweine kosten“, sagt er. Die Erträge werden streng begrenzt: Im Durchschnitt ergeben zwei Rebstöcke eine Flasche Wein.
 
 Die Geschichte von 2HA ist eine Geschichte geduldigen Wachstums, vieler Experimente und lebenslangen Lernens. Zumal Csaba das Weinmachen vor allem aus Büchern gelernt hat, ergänzt durch die Erfahrungen von Bekannten, ausländischen Beratern und viele Verkostungen. Im ersten Jahr machte er fünfzig Liter Wein, im nächsten hundert und so weiter, jedes Mal etwas mehr. Die kleinen Mengen gaben ihm Raum zum Lernen. Dass dabei auch einmal ein Wein misslingt, gehört dazu und ist keine Schande. Vor nicht allzu langer Zeit schüttete Csaba eine Partie Shiraz von 2018 weg; auch daraus lerne man, sagt er. „Mein Vater hatte Reben. Er gab mir ein Buch, das ich las, und so brachte ich mir den Weinbau im kleinen Maßstab bei. Dann las ich die gesamte Literatur, stieß auf sehr praxisnahe ausländische Publikationen und lernte durch meine italienischen Bekannten weiter. Ich glaube, im Weinmachen kann man sich im Selbststudium 90 von 100 Punkten erarbeiten. Ich lese viel ausländische Fachliteratur. Mindestens alle drei, vier oder fünf Jahre gibt es in diesem Beruf eine kleine Revolution in der Technik, den Grundsätzen oder der Denkweise. Da bleibe ich immer auf dem Laufenden“, sagt er.
 
@@ -1052,7 +1052,7 @@ Seit einiger Zeit sorgt Csaba auch mit dem ersten ungarischen Olivenöl für Auf
 
 ### Motto:
 
-„Es ging darum, sehr gute Weine zu machen, an die ich glaubte, und sie ihre Trinker selbst finden zu lassen.“
+„Es ging darum, sehr gute Weine zu machen, an die ich glaubte, und sie selbst die Menschen finden zu lassen, die sie trinken.“
 
 ## Besuchsinformationen
 
@@ -1092,7 +1092,7 @@ Alle Orte
 
 4 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -1128,13 +1128,13 @@ Heute bewirtschaften sie achtzehn Hektar in einigen der besten Lagen des Szent G
 
 Auf dem Bencze Birtok werden die Reben mit Demut gegenüber der Natur und so wenigen Eingriffen wie möglich gepflegt. Man lässt der Natur ihren Lauf und erzwingt keinen Ertrag. Das lässt natürlich auch Raum für Fehler und bedeutet, dass jedes Jahr und jeder Jahrgang anders ist. Genau das macht es so spannend.
 
-Zur Pflege gehört auch das Arbeiten nach dem Mondkalender, der Einsatz von Schachtelhalm-, Brennnessel- und Kamillentee gegen Schädlinge sowie das stundenlange Gehen durch die Rebzeilen. István kennt seine Rebstöcke einzeln. Bei all dem versteht sich die Lese von Hand beinahe von selbst: Keine Maschine kann achtsame Hände ersetzen.
+Zur Pflege gehört auch das Arbeiten nach dem Mondkalender, der Einsatz von Schachtelhalm-, Brennnessel- und Kamillentee gegen Schädlinge sowie stundenlange Rundgänge durch die Rebzeilen. István kennt jeden einzelnen Rebstock. Bei all dem versteht sich die Lese von Hand beinahe von selbst: Keine Maschine kann achtsame Hände ersetzen.
 
 ### Naturweine und eine Denkweise
 
 Eines der wichtigsten Ziele des Weinguts ist es, das einzigartige vulkanische Terroir zum Ausdruck zu bringen und alte, in Vergessenheit geratene ungarische Rebsorten und solche, die hier besonders heimisch sind, wiederzuentdecken. István glaubt, dass minimale Eingriffe das Beste aus den Trauben herausholen. Sie erzeugen ungeschönte, unfiltrierte Weine, mittlerweile ohne Schwefelzusatz.
 
-In jedem Schluck Bencze-Wein begegnen uns ein besonderer Geschmack und eine ganz eigene Energie. Strenge Grundsätze bestimmen die Arbeit im Weinberg und im Keller. Beim Abstich hilft die Schwerkraft; auf dem Weg vom Most zum Wein soll so wenig wie möglich umgefüllt werden: höchstens dreimal, einschließlich der Abfüllung. Seit Herbst 2014 werden die Weinberge biodynamisch bewirtschaftet.
+In jedem Schluck Bencze-Wein begegnen uns ein besonderer Geschmack und eine ganz eigene Energie. Strenge Grundsätze bestimmen die Arbeit im Weinberg und im Keller. Beim Abstich hilft die Schwerkraft; auf dem Weg vom Most zum Wein soll so wenig wie möglich umgefüllt werden: höchstens dreimal, einschließlich der Abfüllung. Seit Herbst 2014 arbeitet das Weingut biodynamisch.
 
 Alle Flächen sind biologisch und biodynamisch zertifiziert (Demeter).
 
@@ -1180,7 +1180,7 @@ Alle Orte
 
 7 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -1206,7 +1206,7 @@ Die Geschichte von Boksay Pincészet reicht in die 1980er-Jahre zurück, als Dr.
 
 Eigentlich sollte das Haus vor allem ein Ferienhaus sein, aber so einfach war das nicht: Die Reben, die dazugehörten, mussten schließlich von jemandem gepflegt werden. Und so entstand Boksay Pincészet.
 
-Heute bewirtschaften sie fünfeinhalb Hektar Reben und keltern daraus Wein. Ihr Ziel ist höchste Qualität, und das schmeckt man im Glas. Hier gibt es Kéknyelű, Rosé und sogar Orange Wine. Wusstet ihr, dass es weltweit nur vierzig Hektar Kéknyelű gibt, von denen zwei der Familie Boksay gehören? Schon deshalb würden wir uns eine Verkostung nicht entgehen lassen! Der Name Orange Wine führt ein wenig in die Irre: Es kommen keine Orangen hinein, es geht nur um die besondere Farbe, und gerade die macht neugierig. Er wird aus Grauburgunder gekeltert, der ein bis zwei Wochen auf der Maische bleibt und so seinen schönen Orangeton bekommt. Wer vorbeikommt, sollte von jedem Wein ein Glas probieren. Und auch Traubenbrand macht die Familie!
+Heute bewirtschaften sie fünfeinhalb Hektar Reben und keltern daraus Wein. Ihr Ziel ist höchste Qualität, und das schmeckt man im Glas. Hier gibt es Kéknyelű, Rosé und sogar Orange Wine. Wusstet ihr, dass es weltweit nur vierzig Hektar Kéknyelű gibt, von denen zwei der Familie Boksay gehören? Schon deshalb würden wir uns eine Verkostung nicht entgehen lassen! Der Name Orange Wine führt ein wenig in die Irre: Es kommen keine Orangen hinein, es geht nur um die besondere Farbe, und gerade die macht neugierig. Er wird aus Grauburgunder gekeltert, der ein bis zwei Wochen auf der Maische bleibt und so seinen schönen Orangeton bekommt. Wer vorbeikommt, sollte von jedem Wein ein Glas probieren. Und auch Weinbrand macht die Familie!
 
 Wenn ihr bei den Boksays ankommt, sucht euch einen guten Wein aus und nehmt auf der Terrasse Platz: mit Blick auf den Balaton, die Burg Szigliget und den Badacsony. Die Lengyel-Kapelle liegt gleich oberhalb des Weinguts, nur wenige Gehminuten entfernt. Wir übertreiben nicht, wenn wir sagen: Das ist einer der schönsten Ausblicke, die es gibt!
 
@@ -1251,7 +1251,7 @@ Bildquelle: Mohai Balázs / Hype&Hyper; Genehmigung erforderlich
 
 6 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2021
 
@@ -1321,7 +1321,7 @@ Bildquelle: VEOL – Foto vor Ort; Zustimmung des Fotografen und der Abgebildete
 
 3 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2024
 
@@ -1374,7 +1374,7 @@ Bildquelle: Garda Pince – Veranstaltungsfoto; Bildnachweis noch offen
 
 1 Jahrgang in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2026
 
@@ -1421,7 +1421,7 @@ Alle Orte
 
 8 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -1500,7 +1500,7 @@ Bildquelle: VisitBalaton365 – Markt in Hegymagas, Motiv mit Bezug zum Ort; Bil
 
 3 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2024
 
@@ -1552,7 +1552,7 @@ Alle Orte
 
 8 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -1584,11 +1584,11 @@ Esszlessz · 2018 · Veranstaltungstipp
 
 ## Über diesen Ort
 
-Das Weingut Hóbor liegt an der Südwestseite des Berges, am Ortsrand von Hegymagas. Der echte Familienbetrieb bewirtschaftet sieben eigene Hektar und zusätzliche gepachtete Weinberge.
+Das Weingut Hóbor liegt an der Südwestseite des Berges, am Ortsrand von Hegymagas. Der echte Familienbetrieb bewirtschaftet sieben Hektar eigene Rebfläche und zusätzliche gepachtete Weinberge.
 
 Sie glauben, dass sich das Schicksal eines guten Weins im Weinberg entscheidet. Deshalb pflegen sie traditionelle Anbaumethoden und achten auf niedrige Erträge.
 
-Mit Leidenschaft und nach bestem Wissen schaffen sie für die Reben alle notwendigen Voraussetzungen, damit die Trauben ihre schönsten Geschmacks- und Duftnoten in den Wein mitbringen.
+Mit Leidenschaft und nach bestem Wissen schaffen sie für die Reben alle notwendigen Voraussetzungen, damit die Trauben ihre feinsten Aromen in den Wein mitbringen.
 
 Im Keller bevorzugen sie die moderne reduktive Weinbereitung. Statt in Holzfässern werden die Weine in Tanks vergoren und ausgebaut; so bleiben sie frisch und behalten ihre Aromen.
 
@@ -1596,7 +1596,7 @@ Im Keller bevorzugen sie die moderne reduktive Weinbereitung. Statt in Holzfäss
 
 Die Familie Hóbor möchte in ihren Weinen die besonderen Gegebenheiten des Szent György-hegy weitergeben: den Basaltboden und die mineralischen Noten, die primären Geschmacks- und Duftnoten der Trauben, die wunderbaren Wachstumsbedingungen und das Klima.
 
-Schaut vorbei und probiert einige der traditionellen Rebsorten der Region: Welschriesling, Grauburgunder, Muskateller und Kéknyelű. Doch damit nicht genug: Es gibt auch Blaufränkisch, Irsai Olivér und Cabernet Sauvignon. Lasst euch den als Marke geschützten Bodzás-Wein nicht entgehen! Dieses Getränk auf Weinbasis, das nach einem ganz eigenen Familienrezept aromatisiert wird, ist ein absoluter Liebling lauer Sommerabende.
+Schaut vorbei und probiert einige der traditionellen Rebsorten der Region: Welschriesling, Grauburgunder, Muskateller und Kéknyelű. Doch damit nicht genug: Es gibt auch Blaufränkisch, Irsai Olivér und Cabernet Sauvignon. Lasst euch den als Marke geschützten Bodzás-Wein nicht entgehen! Dieses Getränk auf Weinbasis, das nach einem ganz eigenen Familienrezept aromatisiert wird, ist ein echter Favorit an lauen Sommerabenden.
 
 Und noch sind nicht alle Spezialitäten aufgezählt: Es gibt auch Ürmös, einen süßen Aperitif auf Weinbasis mit sechzehn Kräutern und Gewürzen, den die Familie traditionell wegen seiner wohltuenden Eigenschaften schätzt.
 
@@ -1635,7 +1635,7 @@ Alle Orte
 
 8 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -1714,7 +1714,7 @@ Alle Orte
 
 2 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2025
 
@@ -1788,7 +1788,7 @@ Alle Orte
 
 8 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -1820,7 +1820,7 @@ Bor és Piac · 2019 · Veranstaltungstipp
 
 ## Über diesen Ort
 
-Caspar und Erika Killer bauen auf ihrem zwei Hektar großen Familien-Mikroweingut seit über zwanzig Jahren biologisch Trauben und Obst an.
+Caspar und Erika Killer bauen auf ihrem zwei Hektar großen kleinen Familienweingut seit über zwanzig Jahren biologisch Trauben und Obst an.
 
 Neben Weintrauben verarbeiten sie elf Tafeltraubensorten, Obst von den eigenen Bäumen und Kräuter zu Sirupen, Konfitüren, weiteren Spezialitäten und verschiedenen handgefertigten Produkten.
 
@@ -1828,7 +1828,7 @@ Sie setzen bei der Verarbeitung und Haltbarmachung ausschließlich auf natürlic
 
 Sie kennen jede Etappe im Leben ihrer Produkte, vom Anbau bis zum Verkauf.
 
-Diese Haltung und die Herausforderungen der Vielfalt machen ihre Arbeit und ihre Produkte kreativ, interessant, individuell und spannend.
+Diese Haltung und die Herausforderungen der Vielfalt lassen immer wieder Neues und Spannendes entstehen, sowohl bei der Arbeit als auch bei ihren Produkten.
 
 ### Das Weingut
 
@@ -1879,7 +1879,7 @@ Alle Orte
 
 1 Jahrgang in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2026
 
@@ -1926,7 +1926,7 @@ Früherer Ort · Gästehaus / Vinothek
 
 1 Jahrgang in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -1974,7 +1974,7 @@ Angyal Pince · Bildquelle: GoTourist
 
 4 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -2017,7 +2017,7 @@ Ein Ausschnitt aus der illustrierten Hajnalig-Karte.
 
 2 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -2055,7 +2055,7 @@ Weine des Weinguts Hoffmann, kein Foto des Kellergebäudes · Bildquelle: Hoffma
 
 3 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -2115,7 +2115,7 @@ Ein Ausschnitt aus der illustrierten Hajnalig-Karte.
 
 1 Jahrgang in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2020
 
@@ -2156,7 +2156,7 @@ Kiss Pince – Rebzeilen aus dem ursprünglichen Webauftritt · Bildquelle: Hajn
 
 2 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2020
 
@@ -2200,7 +2200,7 @@ Ein Ausschnitt aus der illustrierten Hajnalig-Karte.
 
 1 Jahrgang in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -2241,7 +2241,7 @@ Weingut Magashegy – Anwesen · Bildquelle: Magashegy Pincészet
 
 3 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -2302,7 +2302,7 @@ Weinauswahl von Gyula Szarka (2018), kein Foto des Orts · Bildquelle: Médiakli
 
 1 Jahrgang in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -2339,7 +2339,7 @@ Szent György Pince és Étterem · Bildquelle: Gemeinde Szent György-hegy
 
 3 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -2385,7 +2385,7 @@ Taberna Infinito – Restaurant und botanischer Garten · Bildquelle: Taberna In
 
 2 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -2444,7 +2444,7 @@ Varga Pince – Außenansicht · Bildquelle: Restaurant Guru
 
 1 Jahrgang in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -2488,7 +2488,7 @@ Bildquelle: Kutyakaparó – Veranstaltungsfoto; Bildnachweis noch offen
 
 8 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -2547,7 +2547,7 @@ Alle Orte
 
 4 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2023
 
@@ -2579,9 +2579,9 @@ Der verspielte kleine Ort, liebevoll „Llamateka“ genannt, ist fröhlich und 
 
 ### Die Anfänge
 
-Alle Winzer, die bei La Llama vertreten sind, sind leidenschaftliche, kundige und inspirierende Menschen, deren Weine wunderbare Geschichten und Methoden in sich tragen.
+Alle Winzer, die bei La Llama vertreten sind, sind leidenschaftliche, kundige und inspirierende Menschen, hinter deren Weinen wunderbare Geschichten und besondere Arbeitsweisen stehen.
 
-Die Gründer Carine und Jordi kommen aus dem kreativen Filmbereich und wollten ihrer Kreativität auch auf einem anderen Gebiet Ausdruck verleihen. Stets offen dafür, zu lernen und etwas Neues, Anderes und Spannendes auszuprobieren, sahen sie in dieser naturbelassenen Umgebung ihre Chance, in die Welt des Weins einzutauchen. Sie wollten sowohl das Weinmachen als auch eine Vinothek versuchen. Und so entstand La Llama Lounge inmitten dieser wunderschönen Hügel.
+Die Gründer Carine und Jordi kommen aus der Filmbranche und wollten ihrer Kreativität auch auf einem anderen Gebiet Ausdruck verleihen. Stets offen dafür, zu lernen und etwas Neues, Anderes und Spannendes auszuprobieren, sahen sie in dieser naturbelassenen Umgebung ihre Chance, in die Welt des Weins einzutauchen. Sie wollten sich sowohl in der Weinbereitung als auch mit einer eigenen Vinothek versuchen. Und so entstand La Llama Lounge inmitten dieser wunderschönen Hügel.
 
 „Es war unglaublich viel zu lernen, mit allen Höhen und Tiefen, aber wie wunderbar ist es, mit der Gemeinschaft am Szent György-hegy und im Einklang mit der Natur etwas Neues zu schaffen“, erzählen Carine und Jordi. Mit katalanischen und französisch-australisch-ungarischen Wurzeln beschäftigen sie sich besonders gern mit diesen Regionen, suchen nach besonderen Weinen und teilen sie mit ihren Gästen.
 
@@ -2626,7 +2626,7 @@ Alle Orte
 
 8 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -2666,7 +2666,7 @@ Ihre Weine sollen die Persönlichkeit und den Charakter jeder Rebsorte zeigen. D
 
 Bei Familie Molnár gibt es eine schöne Auswahl trockener Weißweine: Riesling, Grauburgunder, Sauvignon Blanc, Welschriesling, Chardonnay und den duftigeren Irsai Olivér.
 
-„Setzt euch auf den Keller und lasst die schönste Landschaft des Balaton-Oberlands auf euch wirken. Probiert die Harmonie der Aromen, die aus dem vulkanischen Boden des Berges, den Trauben und dem Sonnenschein entsteht“, lautet Péters Botschaft an alle Gäste.
+„Nehmt oben auf dem Keller Platz und lasst die schönste Landschaft des Balaton-Oberlands auf euch wirken. Probiert die Harmonie der Aromen, die aus dem vulkanischen Boden des Berges, den Trauben und dem Sonnenschein entsteht“, lautet Péters Botschaft an alle Gäste.
 
 Eines steht fest: Lass dir einen Besuch nicht entgehen. Vielleicht fühlst du dich beinahe selbst wie ein Teil der Familie!
 
@@ -2693,7 +2693,7 @@ Alle Orte
 
 6 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2021
 
@@ -2733,7 +2733,7 @@ In ihrer eigenen Arbeit sucht Tünde durch ihre Weine ein höheres Bewusstsein u
 
 ### Die Weine und die Natur
 
-Tünde und ihre Familie begrüßen die Besucher mit einer breiten Auswahl: Müller-Thurgau, Chardonnay, Welschriesling, Riesling, Hárslevelű, Pinot-Noir-Rosé und Rotweine. Die Weine werden sowohl reduktiv als auch im Fass ausgebaut. Reben und Wein werden so natürlich wie möglich gepflegt, ohne künstliche Geschmacks-, Duft- oder Farbstoffe, damit die besonderen Eigenschaften der Frucht und der Lage zur Geltung kommen.
+Tünde und ihre Familie begrüßen die Besucher mit einer breiten Auswahl: Müller-Thurgau, Chardonnay, Welschriesling, Riesling, Hárslevelű, Pinot-Noir-Rosé und Rotweine. Die Weine werden sowohl reduktiv als auch im Fass ausgebaut. Sie bauen die Reben an und bereiten die Weine so naturnah wie möglich zu, ohne künstliche Geschmacks-, Duft- oder Farbstoffe, damit die besonderen Eigenschaften der Frucht und der Lage zur Geltung kommen.
 
 In ihrer Naturnähe zählen sie auch Insekten, Vögel, einen Hund und eine Katze zu ihren Helfern im Weinberg. Der Nachhaltigkeit wegen versucht die Familie, alles von örtlichen Erzeugern zu beziehen und so einen geringeren ökologischen Fußabdruck zu hinterlassen. Wie Tünde sagt: „Die Natur kommt zuerst!“
 
@@ -2776,7 +2776,7 @@ Alle Orte
 
 8 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -2824,7 +2824,7 @@ Attila restaurierte die erworbenen Grundstücke, Keller und Häuser, die heute i
 
 ### Eine Lebenseinstellung
 
-Auf die Frage, warum er mit dem Weinmachen begonnen habe, antwortete Attila, um mit der Welt da oben in Verbindung zu bleiben.
+Auf die Frage, warum er mit dem Weinmachen begonnen habe, antwortete Attila: Er wolle mit der Welt da oben in Verbindung bleiben.
 
 Im Weinberg gibt es keine Rangordnung, nur Gleichheit — und man muss sich bücken können.
 
@@ -2880,7 +2880,7 @@ Alle Orte
 
 9 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -2914,7 +2914,7 @@ Borsmenta · Interview In Emese Nyáris eigenen Worten.
 
 ## Über diesen Ort
 
-Wer schon einmal unter der violetten Blauregenlaube der Nyári Pince Platz genommen hat, besonders zur Blüte, wenn alles in Violett getaucht ist, und dort wenigstens ein Glas Wein getrunken hat, der hat gewiss etwas von der Zeitlosigkeit erfahren. Eines der ikonischen Familienweingüter des Szent György-hegy ist nicht nur für seine Weine besonders: Von allen Weinterrassen bietet diese womöglich den höchsten Ausblick.
+Wer schon einmal unter der violetten Blauregenlaube der Nyári Pince Platz genommen hat, besonders zur Blüte, wenn alles in Violett getaucht ist, und dort wenigstens ein Glas Wein getrunken hat, der hat gewiss etwas von der Zeitlosigkeit erfahren. Dieses traditionsreiche Familienweingut ist nicht nur wegen seiner Weine besonders: Seine Terrasse liegt vielleicht am höchsten von allen Weinterrassen des Berges.
 
 Die Geschichte des Kellers reicht bis 1978 zurück, als Familie Nyári am Berg mit dem Weinbau begann. Heute führen die zweite und dritte Generation das Gut: Ödön Nyári und seine Tochter Emese, gemeinsam mit Emeses Partner Gyula. Ödön kümmert sich hauptsächlich um den Verkauf, Emese leitet die Arbeit im Weinberg.
 
@@ -2922,11 +2922,11 @@ Im Keller versuchen sie, gemeinsam zu entscheiden. Das Weingut der Nyáris ist e
 
 Das zentrale Presshaus am Südhang kaufte Ödön Nyári senior. Seine Liebe zu Reben und Wein gab er an seinen Sohn weiter, der 1994 mit der Sanierung des alten Hauses begann und eine moderne Kellerei errichtete. Auf diese ersten Schritte folgte eine rasche Entwicklung mit neuen Sorten, mehr Fläche und einem größeren Keller.
 
-Sie achten die Tradition und setzen zugleich moderne Technik ein, um das Beste aus den Weinen herauszuholen. Im Sortiment finden sich Welschriesling, Grauburgunder, Riesling und der heimische Kéknyelű. Eine Spezialität des Kellers ist Hárslevelű, der der Familie Jahr für Jahr Erfolge beschert. Ohne ihn probiert zu haben, sollte man nicht gehen. 2009 wurde ein neuer Kellertrakt eröffnet, mit Weingewölbe, einem Verkostungsraum für sechzig Personen und Fasshalle. An den Süd-, Ost- und Westhängen bewirtschaften sie neuneinhalb Hektar.
+Sie achten die Tradition und setzen zugleich moderne Technik ein, um das Beste aus den Weinen herauszuholen. Im Sortiment finden sich Welschriesling, Grauburgunder, Riesling und der heimische Kéknyelű. Eine Spezialität des Kellers ist Hárslevelű, der der Familie Jahr für Jahr Erfolge beschert. Ohne ihn probiert zu haben, sollte man nicht gehen. 2009 wurde ein neuer Kellertrakt eröffnet, mit einem Weintresor, einem Verkostungsraum für sechzig Personen und Fasshalle. An den Süd-, Ost- und Westhängen bewirtschaften sie neuneinhalb Hektar.
 
 ### Generationen
 
-„In den Weinen des Szent György-hegy steckt ein großes Potenzial, das unserer Meinung nach im Holzfass am besten zur Geltung kommt“, sagt Ödön. „Aber die Fasshalle ist auch ein großer Spielplatz. Vor allem am Anfang haben wir viel experimentiert: Welchem Wein tut wieviel Reife gut? Wie lange soll er im Fass bleiben? Nehmen wir ein Erstbelegungsfass oder eines, das schon oft benutzt wurde? Soll der Wein nur darin reifen oder auch darin vergären …“
+„In den Weinen des Szent György-hegy steckt ein großes Potenzial, das unserer Meinung nach im Holzfass am besten zur Geltung kommt“, sagt Ödön. „Aber die Fasshalle ist auch ein großer Spielplatz. Vor allem am Anfang haben wir viel experimentiert: Welchem Wein tut wie viel Reifezeit gut? Wie lange soll er im Fass bleiben? Nehmen wir ein Erstbelegungsfass oder eines, das schon oft benutzt wurde? Soll der Wein nur darin reifen oder auch darin vergären …“
 
 Zum Glück hat sich die Leidenschaft fürs Weinmachen auch auf die dritte Generation übertragen. Emese Nyári erzählt, dass sie mit fünfzehn durch einen Schluck eines spannenden Rotweins selbst beschloss, Winzerin zu werden. Die Weinlesen, das gemeinsame Arbeiten, Essen und Weintrinken brachten die Familie stets zusammen, und diese schönen Erinnerungen sind für sie noch sehr lebendig.
 
@@ -2936,7 +2936,7 @@ Es war ein langer Weg, bis diese Landschaft meine Heimat wurde. Heute bin ich ei
 
 ### Im Weinkeller
 
-Den Verkostungsraum öffnet noch immer ein halbmeterlanger Kellerschlüssel; drinnen stehen Großvaters alte Presse und Erinnerungsstücke aus der Geschichte des Kellers.
+Der Verkostungsraum wird noch immer mit einem halben Meter langen Kellerschlüssel geöffnet; drinnen stehen Großvaters alte Presse und Erinnerungsstücke aus der Geschichte des Kellers.
 
 „Wir betreiben integrierten Weinbau“, erklärt Emese. „Wir arbeiten mit umweltschonenden Methoden und schützen Nützlinge, behalten uns aber die Mittel vor, die Reben bei Krankheiten zu schützen. Ich glaube, wer guten Wein machen möchte, muss den Trauben größte Aufmerksamkeit schenken, denn ein großer Teil des Ergebnisses entscheidet sich genau hier!“
 
@@ -2982,7 +2982,7 @@ Bildquelle: Hajnalig – Originalfoto
 
 4 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2023
 
@@ -3032,7 +3032,7 @@ Alle Orte
 
 2 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2025
 
@@ -3056,7 +3056,7 @@ Zsolt Palkó ist familiär mit dem Szent György-hegy verbunden: Die Familie sei
 
 Seit 2019 bewirtschaftet er auf der Hegymagas-Seite einen Furmint-Weinberg. Der Furmint ist einer seiner Vorzeigeweine geworden; bei einer Verkostung sollte er auf keinen Fall fehlen! Das Weingut selbst zog 2024 auf den Berg, und seitdem empfängt ein wunderschöner kleiner Keller am Südhang die Besucher.
 
-### Eine Haltung und die Weine
+### Philosophie und Weine
 
 Für Zsolt ist Wein ein gemeinsames Werk von Natur und Mensch.
 
@@ -3100,7 +3100,7 @@ Alle Orte
 
 8 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2019
 
@@ -3185,7 +3185,7 @@ Alle Orte
 
 9 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -3225,7 +3225,7 @@ Nicht zufällig kaufte er sein erstes Grundstück hier: drei Zehntel Hektar Kék
 
 ### Das Presshaus
 
-„Seit 2013 bin ich Hüter des über zweihundert Jahre alten Winzerhauses unterhalb des Vércse-szirt. Die paar hundert Kéknyelű-Reben am steilen Hang dahinter von Hand zu bewirtschaften, ist jedes Jahr eine echte Herausforderung. Doch gerade anhand der Weine aus solchen besonderen Orten versteht man, warum die Menschen am Szent György-hegy seit Jahrtausenden Reben anbauen. Ich glaube, dass sich Terroir und Sorte im Wein ergänzen müssen. Meine Weine entstehen durch gelenkte Spontangärung; der jeweilige Jahrgang und die gelesenen Trauben bestimmen die Technik“, erzählt Bálint, der vor allem trinkige, liebenswerte Weine machen möchte. Neben seinem eigenen kleinen Weinberg ist er seit 2016 Winzer bei Sabar Pince in Káptalantóti. Seine Achtung vor Herkunft und Natur und zugleich seine moderne Herangehensweise sind auch in diesen Weinen spürbar.
+„Seit 2013 bin ich Hüter des über zweihundert Jahre alten Winzerhauses unterhalb des Vércse-szirt. Die paar hundert Kéknyelű-Reben am steilen Hang dahinter von Hand zu bewirtschaften, ist jedes Jahr eine echte Herausforderung. Doch gerade anhand der Weine aus solchen besonderen Orten versteht man, warum die Menschen am Szent György-hegy seit Jahrtausenden Reben anbauen. Ich glaube, dass sich Terroir und Sorte im Wein ergänzen müssen. Meine Weine entstehen durch gelenkte Spontangärung; der jeweilige Jahrgang und die gelesenen Trauben bestimmen die Technik“, erzählt Bálint, der vor allem zugängliche Weine, die man einfach gern trinkt machen möchte. Neben seinem eigenen kleinen Weinberg ist er seit 2016 Winzer bei Sabar Pince in Káptalantóti. Seine Achtung vor Herkunft und Natur und zugleich seine moderne Herangehensweise sind auch in diesen Weinen spürbar.
 
 ## Besuchsinformationen
 
@@ -3260,7 +3260,7 @@ Alle Orte
 
 8 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2018
 
@@ -3300,13 +3300,13 @@ Szászi Birtok und der Name Szászi sind eine Art Institution, nicht nur am Szen
 
 Ein echtes Familienweingut ist das, eines jener selten gewordenen, in denen mehrere Generationen zusammenwirken.
 
-Das Familienoberhaupt, Endre Szászi, ist stets am Ball, streift durch Hügel und Weinberge: Eben taucht er dort auf, wo die Reben geschnitten werden, dann schon begrüßt er die Neuankömmlinge im Restaurant. Seine Frau Heni prägt zunehmend das Erscheinungsbild der Weine. Die wunderschön komponierten, strukturierten Gemälde hinter den neuen Etiketten stammen von ihr. Den jüngeren Endre findet man oft in der gemütlichen Vinothek, vor allem im Sommer, wenn unter den mächtigen Nussbäumen am Fuß der Rebzeilen stets munteres Treiben herrscht.
+Das Familienoberhaupt, Endre Szászi, ist stets am Ball, streift durch Hügel und Weinberge: Eben taucht er dort auf, wo die Reben geschnitten werden, dann schon begrüßt er die Neuankömmlinge im Restaurant. Seine Frau Heni prägt zunehmend das Erscheinungsbild der Weine. Die wunderschön komponierten, strukturierten Gemälde, die als Vorlage für die neuen Etiketten dienen stammen von ihr. Den jüngeren Endre findet man oft in der gemütlichen Vinothek, vor allem im Sommer, wenn unter den mächtigen Nussbäumen am Fuß der Rebzeilen stets munteres Treiben herrscht.
 
-Doch wie hat alles begonnen? Endre Szászi wuchs in Szigliget auf und studierte Weinbau, ganz in den Fußstapfen seines Vaters. Dieser arbeitete beim Badacsony-Staatsgut und als Kellermeister des Eszterházy-Guts in Szigliget, starb aber leider sehr jung. Das eigentliche Lernen begann für Endre später draußen im Weinberg. Vieles musste er sich selbst erarbeiten: die Lage und das Terroir kennenlernen, die Umwelt pflegen und schützen und die Reben konsequent ökologisch bewirtschaften. 2009 wurde das Gut zum Bio-Betrieb des Jahres gekürt. Gelesen wird von Hand, die Trauben kommen unversehrt in den Keller. Die Verarbeitung erfolgt schonend mit temperaturgeregelten Tanks und einer pneumatischen Presse.
+Doch wie hat alles begonnen? Endre Szászi wuchs in Szigliget auf und studierte Weinbau, ganz in den Fußstapfen seines Vaters. Dieser arbeitete beim Staatsgut Badacsony und als Kellermeister des Eszterházy-Guts in Szigliget, starb aber leider sehr jung. Das eigentliche Lernen begann für Endre später draußen im Weinberg. Vieles musste er sich selbst erarbeiten: die Lage und das Terroir kennenlernen, die Umwelt pflegen und schützen und die Reben konsequent ökologisch bewirtschaften. 2009 wurde das Gut zum Bio-Betrieb des Jahres gekürt. Gelesen wird von Hand, die Trauben kommen unversehrt in den Keller. Die Verarbeitung erfolgt schonend mit temperaturgeregelten Tanks und einer pneumatischen Presse.
 
 ### Die Geschichte des Weinguts
 
-Die Geschichte des Szászi Birtok begann in Szigliget mit einer Vinothek unterhalb der Burg. Endre erkannte mit gutem Gespür, dass es sinnvoll war, Weine der örtlichen Winzer zu kaufen und abzufüllen, denn genau danach fragten die Leute am meisten. Die Vinothek gibt es noch heute, nun mit den eigenen Familienweinen; nicht weit entfernt, am Szent György-hegy, begann das Weingut seine Flügel auszubreiten. In Hegymagas fand Endre sein eigenes Märchenland, über das Károly Eötvös so begeistert schrieb: „Bevor Gott diese schuf, hatte er erst seine Kurse in der Bildhauerei absolviert. Er besaß dafür göttliches Genie. Und als er es durch lange Übung vervollkommnet hatte, schuf er die Berge. Jeder ist eine vollkommene Skulptur.“ Im Jahr 2000 entstanden das Familienhaus und der Keller darunter, heute bewirtschaften sie knapp zwanzig Hektar. Das Weingut hat sich zu einem echten agrartouristischen Ziel entwickelt, wo man gut ein ganzes Wochenende verbringen kann. Zu den Weinbergen kamen die hübschen, ganz selbstverständlich in der Landschaft stehenden Presshäuser, heute Gästehäuser, außerdem die Vinothek am Berg und ein Panoramarestaurant mit saisonaler Küche. Neben den traditionellen goldfarbenen, geschmacksreichen Weinen des Basalt-Terroirs hat die Szászis in den letzten Jahren auch die Experimentierlust gepackt: Heute gibt es Orange Wine, Schaumwein und sogar Pét-Nat zu probieren.
+Die Geschichte des Szászi Birtok begann in Szigliget mit einer Vinothek unterhalb der Burg. Endre erkannte mit gutem Gespür, dass es sinnvoll war, Weine der örtlichen Winzer zu kaufen und abzufüllen, denn genau danach fragten die Leute am meisten. Die Vinothek gibt es noch heute, nun mit den eigenen Familienweinen; nicht weit entfernt, am Szent György-hegy, begann das Weingut seine Flügel auszubreiten. In Hegymagas fand Endre sein eigenes Märchenland, über das Károly Eötvös so begeistert schrieb: „Bevor Gott diese schuf, hatte er erst seine Kurse in der Bildhauerei absolviert. Er besaß dafür göttliches Genie. Und als er es durch lange Übung vervollkommnet hatte, schuf er die Berge. Jeder ist eine vollkommene Skulptur.“ Im Jahr 2000 entstanden das Familienhaus und der Keller darunter, heute bewirtschaften sie knapp zwanzig Hektar. Das Weingut hat sich zu einem echten Ziel für Urlaub auf dem Weingut entwickelt, wo man gut ein ganzes Wochenende verbringen kann. Zu den Weinbergen kamen die hübschen, ganz selbstverständlich in der Landschaft stehenden Presshäuser, heute Gästehäuser, außerdem die Vinothek am Berg und ein Panoramarestaurant mit saisonaler Küche. Neben den traditionellen goldfarbenen, geschmacksreichen Weinen des Basalt-Terroirs hat die Szászis in den letzten Jahren auch die Experimentierlust gepackt: Heute gibt es Orange Wine, Schaumwein und sogar Pét-Nat zu probieren.
 
 ## Besuchsinformationen
 
@@ -3351,7 +3351,7 @@ Bildquelle: Tarányi × John’s Pub – Veranstaltungsfoto; Bildnachweis noch o
 
 4 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2020
 
@@ -3405,7 +3405,7 @@ Alle Orte
 
 6 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2021
 
@@ -3489,7 +3489,7 @@ Bildquelle: Zsili Lab – Ausstellung; Bildnachweis noch offen
 
 3 Jahrgänge in der Hajnalig-Geschichte
 
-Gemeinsame Jahrgänge
+Unsere gemeinsamen Jahrgänge
 
 - 2024
 
