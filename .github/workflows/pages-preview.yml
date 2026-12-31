@@ -22,7 +22,7 @@ jobs:
           set -euo pipefail
           test ! -f hajnalig-rendered-preview.zip
           mkdir -p /tmp/pages-preview
-          for p in index.html adatok.html llms.txt robots.txt .nojekyll assets a-hegy adatkezelesi adatok archivum en de pl cs es hajnalig helyszinek matine megjelenesek partner partnerek programok; do
+          for p in index.html adatok.html llms.txt llms-full.txt knowledge.json robots.txt .nojekyll assets a-hegy adatkezelesi adatok archivum en de pl cs es hajnalig helyszinek matine megjelenesek partner partnerek programok; do
             test -e "$p"
             cp -a "$p" /tmp/pages-preview/
           done

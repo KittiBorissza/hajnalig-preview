@@ -1,0 +1,141 @@
+# Szent György-hegy Hajnalig
+
+> Przewodnik po wzgórzu i jego wydarzeniach. Hajnalig odbędzie się 5 czerwca 2027 r.; programu, biletów i uczestników jeszcze nie ogłoszono. Termin Matiné nie jest jeszcze znany.
+
+Udział w poprzednich edycjach nie oznacza udziału w 2027 r.
+
+## Pełne teksty
+
+- [Pełne teksty](llms-full.txt)
+
+- [Baza wiedzy w formacie maszynowym](knowledge.json)
+
+## Języki
+
+- [hu](../llms.txt)
+
+- [en](../en/llms.txt)
+
+- [de](../de/llms.txt)
+
+- [es](../es/llms.txt)
+
+- [pl](../pl/llms.txt)
+
+- [cs](../cs/llms.txt)
+
+## Strony
+
+- [Szent György-hegy HAJNALIG — 5 czerwca 2027](https://szentgyorgyhegyhajnalig.com/pl/home.html)
+
+- [Wzgórze | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/the-hill.html)
+
+- [Miejsca | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places.html)
+
+- [Szent György-hegy Hajnalig 2027 | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/hajnalig.html)
+
+- [Szent György-hegy Matiné | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/matine.html)
+
+- [Prasa | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/press.html)
+
+- [Archiwum | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/archive.html)
+
+- [Fakty i informacje | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/facts.html)
+
+- [2HA | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/2ha.html)
+
+- [Bencze Birtok | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/bencze.html)
+
+- [Boksay Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/boksay.html)
+
+- [Borbolt a völgyben | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/borbolt-a-volgyben.html)
+
+- [El Valle Grande Ranch | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/el-valle-grande-ranch.html)
+
+- [Garda Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/garda.html)
+
+- [Gilvesy B-üzem | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/gilvesy-buzem.html)
+
+- [Hegymagasi Marhaságok | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/hegymagasi-marhasagok.html)
+
+- [Hóbor Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/hobor.html)
+
+- [Horváth Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/horvath.html)
+
+- [Jakab Badacsony | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/jakab.html)
+
+- [Killer Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/killer.html)
+
+- [Kisapáti Udvar | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/kisapati-udvar.html)
+
+- [4K Vendégház és Vinotéka | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-4k.html)
+
+- [Angyal Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-angyal.html)
+
+- [Goldi Pince / Chill Hill | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-goldi-chillhill.html)
+
+- [Hoffmann Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-hoffmann.html)
+
+- [Kisház a Sárkányvölgyben | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-kishaz.html)
+
+- [Kiss Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-kiss.html)
+
+- [Macskalépcsős Házikó | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-macskalepcsos.html)
+
+- [Magashegy Pincészet | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-magashegy.html)
+
+- [Szarka Gyula Pincészete | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-szarka.html)
+
+- [Szent György Pince és Étterem | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-szent-gyorgy-pince.html)
+
+- [Taberna Infinito | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-taberna.html)
+
+- [Varga Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/korabbi-varga.html)
+
+- [Kutyakaparó | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/kutyakaparo.html)
+
+- [La Llama Lounge | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/la-llama-lounge.html)
+
+- [Molnár Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/molnar.html)
+
+- [Napsárkán Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/napsarkan.html)
+
+- [Napvirág Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/napvirag.html)
+
+- [Nyári Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/nyari.html)
+
+- [Pál Pince | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/pal.html)
+
+- [Palkó Zsolt | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/palko.html)
+
+- [Pap Wines | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/pap-wines.html)
+
+- [Pláne + Földi | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/plane-foldi.html)
+
+- [Szászi Birtok | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/szaszi.html)
+
+- [Tarányi helyszín × John’s Pub | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/taranyi-johns-pub.html)
+
+- [Zöldülő Terasz | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/zoldulo.html)
+
+- [Zsili Lab | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/pl/places/zsili-lab.html)
+
+## Oryginalne dokumenty archiwalne po węgiersku
+
+- [Korábbi adatkezelési tájékoztató | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/archivum/adatkezelesi/)
+
+- [Korábbi ÁSZF | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/archivum/aszf/)
+
+- [2026 – gyakori kérdések | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/archivum/gyik/)
+
+- [Hajnalig 2026 – eseményarchívum | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/archivum/hajnalig-2026/)
+
+- [Korábbi nyereményjáték adatkezelési tájékoztató | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/archivum/nyeremenyjatek-adatkezelesi/)
+
+- [Matiné 2026 – programok | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/archivum/programok-matine/)
+
+- [Hajnalig 2026 – programok | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/archivum/programok/)
+
+- [Korábbi sajtóanyag | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/archivum/sajtanyag-press-kit/)
+
+- [Adatkezelési tájékoztató | Szent György-hegy Hajnalig](https://szentgyorgyhegyhajnalig.com/adatkezelesi/)

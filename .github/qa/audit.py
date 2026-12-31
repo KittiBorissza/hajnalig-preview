@@ -113,6 +113,24 @@ def run(root,prefix='',manifest=None,check_history=False):
     notes.append(f"Geographic points: {sum(p['lat'] is not None for p in mapdata.values())}/27; no fabricated coordinates.")
     datasets=json.loads((root/'adatok/ esemenyek.json'.replace(' ', '')).read_text()) if (root/'adatok/esemenyek.json').exists() else None
     if datasets is None:fail(root,'event data missing')
+    # All public AI editions must be complete and consistent with the website.
+    for lang in LANGS:
+        folder=root if lang=='hu' else root/lang
+        try:
+            k=json.loads((folder/'knowledge.json').read_text())
+            full=(folder/'llms-full.txt').read_text()
+            index=(folder/'llms.txt').read_text()
+            assert k['language']==lang and len(k['venues'])==39
+            assert {v['id'] for v in k['venues']}==slugs
+            assert len(k['pages'])==(56 if lang=='hu' else 47)
+            assert all(v['participation_2027']=='not_announced' for v in k['venues'])
+            assert k['events'][0]['date']=='2027-06-05' and k['events'][1]['date'] is None
+            assert all(p['path'] in pages and p['content_markdown'] in full and '/partnerek/' not in p['path'] for p in k['pages'])
+            assert all(v['profile_url'] in {p['canonical_url'] for p in k['pages']} for v in k['venues'])
+            assert 'llms-full.txt' in index and 'knowledge.json' in index
+            assert '/partnerek/' not in full
+        except (OSError,ValueError,KeyError,AssertionError) as e:
+            fail(folder,'AI visitor edition missing or inconsistent: '+str(e))
     if 'Disallow: /' not in (root/'robots.txt').read_text():fail(root,'preview robots.txt changed')
     if not manifest:
         for path in files:
