@@ -1099,3 +1099,14 @@ body[data-page="helyszinek"] .historic-card .historic-art .historic-motif{height
 @media(max-width:750px){.venue-timeline>li{grid-template-columns:82px minmax(0,1fr)}.venue-timeline>li>h3{font-size:1.8rem}}
 .portrait-teaser p{font-size:.92rem;line-height:1.55;color:#463894;margin:4px 0 0}
 @media(max-width:750px){.portrait-teasers{grid-template-columns:1fr;gap:17px}.portrait-teaser{display:grid;grid-template-columns:40% minmax(0,1fr);align-items:center;gap:14px}.portrait-teaser .spotlight-item{min-width:0}.portrait-teaser .spotlight-label h3{font-size:1.4rem}.portrait-teaser p{font-size:.85rem}}
+
+/* Keep festival cards inside the viewport without clipping the cutout artwork. */
+@media(max-width:750px){
+ .program-editorial{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .program-editorial .event-feature{min-width:0}
+ .home-programs .motif-heading{max-width:100%;min-width:0;overflow-wrap:anywhere}
+}
+@media(max-width:360px){
+ .program-editorial{grid-template-columns:minmax(0,1fr)}
+ .home-programs .motif-heading{font-size:1.75rem}
+}

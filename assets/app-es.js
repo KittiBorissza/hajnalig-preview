@@ -3,7 +3,7 @@ const $=s=>document.querySelector(s);
 const menu=$('.menu');menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));$('#nav').classList.toggle('open',open)});
 const norm=s=>s.toLocaleLowerCase('hu').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const cards=[...document.querySelectorAll('.partner-card')];function filter(){let count=0;for(const c of cards){c.hidden=!(norm(c.dataset.name).includes(norm($('#search').value))&&(!$('#policy').value||c.dataset.policy===$('#policy').value));if(!c.hidden)count++}$('#results').textContent=count+(count===1?' resultado':' resultados');document.querySelectorAll('.venue-group').forEach(g=>g.hidden=!g.querySelector('.partner-card:not([hidden])'));}$('#search')?.addEventListener('input',filter);$('#policy')?.addEventListener('change',filter);
-const key='hajnalig-preview-clicks', consentKey='hajnalig-preview-consent';function read(){try{return JSON.parse(localStorage.getItem(key)||'{}')}catch{return {}}}function consent(){try{return localStorage.getItem(consentKey)==='yes'}catch{return false}}function render(){const target=$('#stats');if(!target)return;target.replaceChildren();const stats=read();for(const [id,n] of Object.entries(stats).sort((a,b)=>b[1]-a[1])){const el=document.createElement('div');el.className='stats-row';el.textContent=id+' · '+n+' kattintás';target.append(el)}if(!Object.keys(stats).length)target.textContent='Még nincs tesztkattintás.'}attachPartnerClickTracking({hasConsent:consent,send:(name,data)=>{const stats=read();const id=data.partner_id+' / '+data.link_type;stats[id]=(stats[id]||0)+1;localStorage.setItem(key,JSON.stringify(stats));render()}});if($('#consent')){$('#consent').checked=consent();$('#consent').addEventListener('change',e=>{localStorage.setItem(consentKey,e.target.checked?'yes':'no');if(!e.target.checked)localStorage.removeItem(key);render()});$('#clear').addEventListener('click',()=>{localStorage.removeItem(key);render()});render()}
+const key='hajnalig-preview-clicks', consentKey='hajnalig-preview-consent';function read(){try{const value=JSON.parse(localStorage.getItem(key)||'{}');return value&&typeof value==='object'&&!Array.isArray(value)?value:{}}catch{return {}}}function consent(){try{return localStorage.getItem(consentKey)==='yes'}catch{return false}}function render(){const target=$('#stats');if(!target)return;target.replaceChildren();const stats=read();for(const [id,n] of Object.entries(stats).sort((a,b)=>b[1]-a[1])){const el=document.createElement('div');el.className='stats-row';el.textContent=id+' · '+n+' kattintás';target.append(el)}if(!Object.keys(stats).length)target.textContent='Még nincs tesztkattintás.'}attachPartnerClickTracking({hasConsent:consent,send:(name,data)=>{const stats=read();const id=data.partner_id+' / '+data.link_type;stats[id]=(stats[id]||0)+1;localStorage.setItem(key,JSON.stringify(stats));render()}});if($('#consent')){$('#consent').checked=consent();$('#consent').addEventListener('change',e=>{localStorage.setItem(consentKey,e.target.checked?'yes':'no');if(!e.target.checked)localStorage.removeItem(key);render()});$('#clear').addEventListener('click',()=>{localStorage.removeItem(key);render()});render()}
 const claim=$('#claim');if(claim){const id=new URLSearchParams(location.search).get('profil');if(id)$('#claim-profile').value=id;claim.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(claim);const blob=new Blob(['Szent György-hegy Hajnalig – profilpontosítás\nHelyszín: '+f.get('profile')+'\n\n'+f.get('changes')],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='profil-javaslat.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),2000)})}
 
 const strip=$('#spotlight-strip');
@@ -39,7 +39,7 @@ if(placeSelect){
     L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxAmpliar:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
     const points=[];
     for(const [id,p] of Object.entries(places)){
-     if(p.lat==null||p.lon==null)continue;
+     if(!Number.isFinite(p.lat)||!Number.isFinite(p.lon)||Math.abs(p.lat)>90||Math.abs(p.lon)>180||!Number.isInteger(p.number))continue;
      const marker=L.marker([p.lat,p.lon],{title:p.name,alt:p.name,icon:L.divIcon({className:'geo-pin',html:'<span>'+p.number+'</span>',iconSize:[34,34],iconAnchor:[17,17]})}).addTo(map);
      marker.on('click',()=>selectPlace(id,false));markers[id]=marker;points.push([p.lat,p.lon]);
     }
@@ -59,7 +59,7 @@ if(placeSelect){
   if(!item){if(mode==='google')loadGoogle();info.textContent='';return}
   profile.href='/hajnalig-preview/es/places/'+encodeURIComponent(id)+'.html';
   info.textContent=item.name;
-  source.href=item.source||'#';
+  try{const u=new URL(item.source);source.href=u.protocol==='https:'?u.href:'#'}catch{source.href='#'}
   const query=item.lat==null?item.name+' Szent György-hegy Magyarország':item.lat+','+item.lon;
   external.href='https://www.google.com/maps/search/?'+new URLSearchParams({api:'1',query});
   external.textContent=item.lat==null?'Buscar en Google Maps':'Ubicación en Google Maps';
@@ -132,7 +132,7 @@ document.querySelectorAll('.map-lightbox-open').forEach(link=>{
 // Partner offer / fake-door prototype. Local, reversible expression of interest,
 // no personal information, no active order or service promised.
 const offerKey='hajnalig-preview-offer-interest-v1';
-function readOffers(){try{return JSON.parse(localStorage.getItem(offerKey)||'{}')}catch{return {}}}
+function readOffers(){try{const value=JSON.parse(localStorage.getItem(offerKey)||'{}');return value&&typeof value==='object'&&!Array.isArray(value)?value:{}}catch{return {}}}
 function updateOfferUI(){
  const offers=readOffers();
  document.querySelectorAll('[data-offer]').forEach(button=>{
@@ -165,7 +165,7 @@ if(venueReportSelect){
   status.textContent='';
   if(changeHash){history.replaceState(null,'',location.pathname+location.search+(panel?'#'+panel.id:''))}
  };
- const fromHash=()=>show(decodeURIComponent(location.hash.slice(1)));
+ const fromHash=()=>{try{show(decodeURIComponent(location.hash.slice(1)))}catch{show('')}};
  venueReportSelect.addEventListener('change',()=>show(venueReportSelect.value,true));
  window.addEventListener('hashchange',fromHash);
  copyBtn.addEventListener('click',async()=>{
