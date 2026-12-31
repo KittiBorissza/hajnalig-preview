@@ -28,7 +28,7 @@ def run(root,prefix):
       venue='partner/2ha/' if lang=='hu' else lang+'/places/2ha.html'
       press='megjelenesek/' if lang=='hu' else lang+'/press.html'
       for width in (320,390,768,1024,1440):
-       page.set_viewport_size({'width':width,'height':900})
+       page.set_viewport_size({'width':width,'height':844 if width==390 else 900})
        for path in (home,places,event,venue,press):
         response=page.goto(base+path,wait_until='domcontentloaded')
         assert response and response.ok,(lang,path)
@@ -83,6 +83,31 @@ def run(root,prefix):
       except Exception as exc:
        failures.append((lang,'functional',str(exc)))
        print(f'FUNCTIONAL {lang}: {exc}',flush=True)
+     # Targeted polish checks at the two requested viewports.
+     for width,height in ((390,844),(1440,900)):
+      page.set_viewport_size({'width':width,'height':height})
+      for path,targets in (
+       ('', ['.event-feature h3>a']),
+       ('archivum/', ['.press-list .press-row>a']),
+       ('adatok.html', ['.data-sheet a[href^="mailto:"]']),
+       ('hajnalig/', ['.illustrated-pin']),
+       ('matine/', []),('megjelenesek/', []),
+       ('archivum/programok/', []),('archivum/programok-matine/', []),('partner/bencze/', [])):
+       page.goto(base+path,wait_until='domcontentloaded')
+       page.evaluate('document.fonts.ready')
+       metrics=page.evaluate("""() => ({width:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,header:getComputedStyle(document.querySelector('header')).position,hero:!!document.querySelector('.inner-photo-hero')})""")
+       if metrics['scroll']>metrics['width']+1 or metrics['header']!='sticky':failures.append((width,height,path,metrics))
+       if path in ('matine/','megjelenesek/') and not metrics['hero']:failures.append((width,height,path,'hero missing'))
+       for selector in targets:
+        boxes=page.locator(selector).evaluate_all("""els=>els.map(e=>{const r=e.getBoundingClientRect();return [r.width,r.height]})""")
+        if not boxes or any(w<43.9 or h<43.9 for w,h in boxes):failures.append((width,height,path,selector,boxes))
+       if path=='megjelenesek/' and width==390:
+        lines=page.locator('h1').evaluate("""e=>{const r=document.createRange();r.selectNodeContents(e);return r.getClientRects().length}""")
+        if lines!=1:failures.append((width,height,path,'H1 wraps',lines))
+       if path=='hajnalig/':
+        colors=page.evaluate("""() => {let p=document.querySelector('.contact-band .updates-callout p'),h=document.querySelector('.contact-band .updates-callout h2'),s=document.querySelector('.event-status-band h2');return {p:getComputedStyle(p).color,h:getComputedStyle(h).color,size:parseFloat(getComputedStyle(s).fontSize),weight:parseInt(getComputedStyle(s).fontWeight)}}""")
+        if colors['p']!='rgb(29, 29, 29)' or colors['h']!='rgb(255, 255, 255)' or colors['size']<32 or colors['weight']<800:failures.append((width,height,path,colors))
+       print(f'POLISH {width}x{height} {path}: {metrics}',flush=True)
      if errors: failures.append(('javascript',errors[:10]))
      assert not failures, failures
      browser.close()

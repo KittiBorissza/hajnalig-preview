@@ -222,3 +222,42 @@ partnerSearch?.addEventListener('input',()=>{
  document.querySelectorAll('.partner-report-directory li').forEach(li=>li.hidden=!norm(li.textContent).includes(query));
 });
 
+
+/* Enlarged hit boxes share overlapping space by nearest pin centre.
+   The original illustrated map and its coordinates never move. */
+function polishMapHitAreas(){
+ document.querySelectorAll('.illustrated-canvas').forEach(canvas=>{
+  const buttons=[...canvas.querySelectorAll('button.illustrated-pin')];
+  if(!buttons.length)return;
+  function refresh(){
+   const rects=buttons.map(b=>b.getBoundingClientRect());
+   if(rects.some(r=>!r.width||!r.height))return;
+   const centers=rects.map(r=>({x:r.left+r.width/2,y:r.top+r.height/2}));
+   buttons.forEach((b,i)=>{
+    const r=rects[i],c=centers[i];
+    let poly=[{x:0,y:0},{x:r.width,y:0},{x:r.width,y:r.height},{x:0,y:r.height}];
+    for(let j=0;j<centers.length;j++){
+     if(j===i)continue;
+     const other=centers[j],dx=other.x-c.x,dy=other.y-c.y;
+     if(!dx&&!dy)continue;
+     const midX=(c.x+other.x)/2-r.left,midY=(c.y+other.y)/2-r.top;
+     const side=p=>(p.x-midX)*dx+(p.y-midY)*dy;
+     const clipped=[];
+     for(let k=0;k<poly.length;k++){
+      const a=poly[k],z=poly[(k+1)%poly.length],sa=side(a),sz=side(z);
+      if(sa<=0)clipped.push(a);
+      if((sa<=0)!==(sz<=0)){const t=sa/(sa-sz);clipped.push({x:a.x+(z.x-a.x)*t,y:a.y+(z.y-a.y)*t});}
+     }
+     poly=clipped;
+     if(!poly.length)break;
+    }
+    b.style.clipPath=poly.length?'polygon('+poly.map(p=>p.x.toFixed(3)+'px '+p.y.toFixed(3)+'px').join(',')+')':'none';
+   });
+  }
+  refresh();
+  if('ResizeObserver' in window)new ResizeObserver(refresh).observe(canvas);
+  canvas.querySelector('img')?.addEventListener('load',refresh);
+  window.addEventListener('resize',refresh,{passive:true});
+ });
+}
+polishMapHitAreas();
